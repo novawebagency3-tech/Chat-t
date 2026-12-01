@@ -1,0 +1,2222 @@
+Run npm run test:e2e
+
+> spotly-demo@0.1.0 test:e2e
+> playwright test
+
+
+Running 28 tests using 1 worker
+
+  ✓   1 [chromium] › tests/e2e/demo.spec.js:11:3 › Spotly Business demo › loads all main views and has no runtime page errors (668ms)
+  ✘   2 [chromium] › tests/e2e/demo.spec.js:23:3 › Spotly Business demo › rejects overlapping appointments for the same collaborator (5.5s)
+  ✘   3 [chromium] › tests/e2e/demo.spec.js:23:3 › Spotly Business demo › rejects overlapping appointments for the same collaborator (retry #1) (5.7s)
+  ✘   4 [chromium] › tests/e2e/demo.spec.js:23:3 › Spotly Business demo › rejects overlapping appointments for the same collaborator (retry #2) (5.7s)
+  ✘   5 [chromium] › tests/e2e/demo.spec.js:40:3 › Spotly Business demo › allows adjacent appointments and rejects appointments outside business hours (30.9s)
+  ✘   6 [chromium] › tests/e2e/demo.spec.js:40:3 › Spotly Business demo › allows adjacent appointments and rejects appointments outside business hours (retry #1) (30.9s)
+  ✘   7 [chromium] › tests/e2e/demo.spec.js:40:3 › Spotly Business demo › allows adjacent appointments and rejects appointments outside business hours (retry #2) (30.9s)
+  ✘   8 [chromium] › tests/e2e/demo.spec.js:60:3 › Spotly Business demo › customer validation accepts only synthetic emails and rejects duplicate names (31.0s)
+  ✘   9 [chromium] › tests/e2e/demo.spec.js:60:3 › Spotly Business demo › customer validation accepts only synthetic emails and rejects duplicate names (retry #1) (30.9s)
+  ✘  10 [chromium] › tests/e2e/demo.spec.js:60:3 › Spotly Business demo › customer validation accepts only synthetic emails and rejects duplicate names (retry #2) (31.0s)
+  ✘  11 [chromium] › tests/e2e/demo.spec.js:80:3 › Spotly Business demo › loyalty redemption requires sufficient points and explicit confirmation (30.9s)
+  ✘  12 [chromium] › tests/e2e/demo.spec.js:80:3 › Spotly Business demo › loyalty redemption requires sufficient points and explicit confirmation (retry #1) (30.9s)
+  ✘  13 [chromium] › tests/e2e/demo.spec.js:80:3 › Spotly Business demo › loyalty redemption requires sufficient points and explicit confirmation (retry #2) (30.9s)
+  ✘  14 [chromium] › tests/e2e/demo.spec.js:92:3 › Spotly Business demo › reset restores seeded data and local navigation works on mobile viewport (30.9s)
+  ✘  15 [chromium] › tests/e2e/demo.spec.js:92:3 › Spotly Business demo › reset restores seeded data and local navigation works on mobile viewport (retry #1) (30.9s)
+  ✘  16 [chromium] › tests/e2e/demo.spec.js:92:3 › Spotly Business demo › reset restores seeded data and local navigation works on mobile viewport (retry #2) (30.9s)
+  ✓  17 [chromium] › tests/e2e/demo.spec.js:101:3 › Spotly Business demo › the demo has no external script, stylesheet or network dependency (498ms)
+  ✓  18 [chromium] › tests/e2e/demo.spec.js:112:3 › Privacy and GDPR demo information › privacy page is reachable, clearly marked as demo, and makes no external requests (262ms)
+  ✘  19 [chromium] › tests/e2e/demo.spec.js:126:3 › Restaurant demo › loads menu and creates a synthetic reservation (534ms)
+  ✘  20 [chromium] › tests/e2e/demo.spec.js:126:3 › Restaurant demo › loads menu and creates a synthetic reservation (retry #1) (712ms)
+  ✘  21 [chromium] › tests/e2e/demo.spec.js:126:3 › Restaurant demo › loads menu and creates a synthetic reservation (retry #2) (784ms)
+  ✓  22 [chromium] › tests/e2e/demo.spec.js:142:3 › Restaurant demo › enforces same-time demo capacity and supports reset (1.0s)
+  ✓  23 [chromium] › tests/e2e/demo.spec.js:165:3 › Restaurant demo › has no external network requests (349ms)
+  ✘  24 [chromium] › tests/e2e/demo.spec.js:176:3 › Beauty center demo › loads and creates a valid synthetic appointment (365ms)
+  ✘  25 [chromium] › tests/e2e/demo.spec.js:176:3 › Beauty center demo › loads and creates a valid synthetic appointment (retry #1) (604ms)
+  ✘  26 [chromium] › tests/e2e/demo.spec.js:176:3 › Beauty center demo › loads and creates a valid synthetic appointment (retry #2) (585ms)
+  ✘  27 [chromium] › tests/e2e/demo.spec.js:191:3 › Beauty center demo › rejects overlapping appointments based on treatment duration (536ms)
+  ✘  28 [chromium] › tests/e2e/demo.spec.js:191:3 › Beauty center demo › rejects overlapping appointments based on treatment duration (retry #1) (550ms)
+  ✘  29 [chromium] › tests/e2e/demo.spec.js:191:3 › Beauty center demo › rejects overlapping appointments based on treatment duration (retry #2) (540ms)
+  ✓  30 [chromium] › tests/e2e/demo.spec.js:202:3 › Beauty center demo › reset restores the initial synthetic bookings (568ms)
+  ✘  31 [mobile-chromium] › tests/e2e/demo.spec.js:11:3 › Spotly Business demo › loads all main views and has no runtime page errors (30.9s)
+  ✘  32 [mobile-chromium] › tests/e2e/demo.spec.js:11:3 › Spotly Business demo › loads all main views and has no runtime page errors (retry #1) (30.9s)
+  ✘  33 [mobile-chromium] › tests/e2e/demo.spec.js:11:3 › Spotly Business demo › loads all main views and has no runtime page errors (retry #2) (30.8s)
+  ✘  34 [mobile-chromium] › tests/e2e/demo.spec.js:23:3 › Spotly Business demo › rejects overlapping appointments for the same collaborator (5.7s)
+  ✘  35 [mobile-chromium] › tests/e2e/demo.spec.js:23:3 › Spotly Business demo › rejects overlapping appointments for the same collaborator (retry #1) (5.7s)
+  ✘  36 [mobile-chromium] › tests/e2e/demo.spec.js:23:3 › Spotly Business demo › rejects overlapping appointments for the same collaborator (retry #2) (5.7s)
+  ✘  37 [mobile-chromium] › tests/e2e/demo.spec.js:40:3 › Spotly Business demo › allows adjacent appointments and rejects appointments outside business hours (30.8s)
+  ✘  38 [mobile-chromium] › tests/e2e/demo.spec.js:40:3 › Spotly Business demo › allows adjacent appointments and rejects appointments outside business hours (retry #1) (30.8s)
+  ✘  39 [mobile-chromium] › tests/e2e/demo.spec.js:40:3 › Spotly Business demo › allows adjacent appointments and rejects appointments outside business hours (retry #2) (30.8s)
+  ✘  40 [mobile-chromium] › tests/e2e/demo.spec.js:60:3 › Spotly Business demo › customer validation accepts only synthetic emails and rejects duplicate names (30.8s)
+  ✘  41 [mobile-chromium] › tests/e2e/demo.spec.js:60:3 › Spotly Business demo › customer validation accepts only synthetic emails and rejects duplicate names (retry #1) (30.9s)
+  ✘  42 [mobile-chromium] › tests/e2e/demo.spec.js:60:3 › Spotly Business demo › customer validation accepts only synthetic emails and rejects duplicate names (retry #2) (30.8s)
+  ✘  43 [mobile-chromium] › tests/e2e/demo.spec.js:80:3 › Spotly Business demo › loyalty redemption requires sufficient points and explicit confirmation (30.9s)
+  ✘  44 [mobile-chromium] › tests/e2e/demo.spec.js:80:3 › Spotly Business demo › loyalty redemption requires sufficient points and explicit confirmation (retry #1) (30.8s)
+  ✘  45 [mobile-chromium] › tests/e2e/demo.spec.js:80:3 › Spotly Business demo › loyalty redemption requires sufficient points and explicit confirmation (retry #2) (30.8s)
+  ✘  46 [mobile-chromium] › tests/e2e/demo.spec.js:92:3 › Spotly Business demo › reset restores seeded data and local navigation works on mobile viewport (6.0s)
+  ✘  47 [mobile-chromium] › tests/e2e/demo.spec.js:92:3 › Spotly Business demo › reset restores seeded data and local navigation works on mobile viewport (retry #1) (5.9s)
+  ✘  48 [mobile-chromium] › tests/e2e/demo.spec.js:92:3 › Spotly Business demo › reset restores seeded data and local navigation works on mobile viewport (retry #2) (6.0s)
+  ✓  49 [mobile-chromium] › tests/e2e/demo.spec.js:101:3 › Spotly Business demo › the demo has no external script, stylesheet or network dependency (525ms)
+  ✓  50 [mobile-chromium] › tests/e2e/demo.spec.js:112:3 › Privacy and GDPR demo information › privacy page is reachable, clearly marked as demo, and makes no external requests (314ms)
+  ✘  51 [mobile-chromium] › tests/e2e/demo.spec.js:126:3 › Restaurant demo › loads menu and creates a synthetic reservation (502ms)
+  ✘  52 [mobile-chromium] › tests/e2e/demo.spec.js:126:3 › Restaurant demo › loads menu and creates a synthetic reservation (retry #1) (748ms)
+  ✘  53 [mobile-chromium] › tests/e2e/demo.spec.js:126:3 › Restaurant demo › loads menu and creates a synthetic reservation (retry #2) (740ms)
+  ✓  54 [mobile-chromium] › tests/e2e/demo.spec.js:142:3 › Restaurant demo › enforces same-time demo capacity and supports reset (913ms)
+  ✓  55 [mobile-chromium] › tests/e2e/demo.spec.js:165:3 › Restaurant demo › has no external network requests (478ms)
+  ✘  56 [mobile-chromium] › tests/e2e/demo.spec.js:176:3 › Beauty center demo › loads and creates a valid synthetic appointment (509ms)
+  ✘  57 [mobile-chromium] › tests/e2e/demo.spec.js:176:3 › Beauty center demo › loads and creates a valid synthetic appointment (retry #1) (750ms)
+  ✘  58 [mobile-chromium] › tests/e2e/demo.spec.js:176:3 › Beauty center demo › loads and creates a valid synthetic appointment (retry #2) (723ms)
+  ✘  59 [mobile-chromium] › tests/e2e/demo.spec.js:191:3 › Beauty center demo › rejects overlapping appointments based on treatment duration (696ms)
+  ✘  60 [mobile-chromium] › tests/e2e/demo.spec.js:191:3 › Beauty center demo › rejects overlapping appointments based on treatment duration (retry #1) (694ms)
+  ✘  61 [mobile-chromium] › tests/e2e/demo.spec.js:191:3 › Beauty center demo › rejects overlapping appointments based on treatment duration (retry #2) (714ms)
+  ✓  62 [mobile-chromium] › tests/e2e/demo.spec.js:202:3 › Beauty center demo › reset restores the initial synthetic bookings (569ms)
+
+
+  1) [chromium] › tests/e2e/demo.spec.js:23:3 › Spotly Business demo › rejects overlapping appointments for the same collaborator 
+
+    Error: expect(locator).toHaveClass(expected) failed
+
+    Locator: locator('#modal')
+    Expected pattern: /open/
+    Received string:  "modal-backdrop"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toHaveClass" locator('#modal') with timeout 5000ms
+      - waiting for locator('#modal')
+        14 × locator resolved to <div id="modal" aria-hidden="true" class="modal-backdrop">…</div>
+           - unexpected value "modal-backdrop"
+
+
+      27 |     await expect(newAppointment).toBeVisible();
+      28 |     await newAppointment.click();
+    > 29 |     await expect(page.locator("#modal")).toHaveClass(/open/);
+         |                                          ^
+      30 |     await page.locator("#appointment-customer").selectOption({ label: "Sofia Rinaldi" });
+      31 |     await page.locator("#appointment-service").selectOption("Piega");
+      32 |     await page.locator("#appointment-date").fill("2026-11-30");
+        at /home/runner/work/demo-Spotly/demo-Spotly/tests/e2e/demo.spec.js:29:42
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--61a07-s-for-the-same-collaborator-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--61a07-s-for-the-same-collaborator-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Spotly-Business-demo--61a07-s-for-the-same-collaborator-chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--61a07-s-for-the-same-collaborator-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Spotly-Business-demo--61a07-s-for-the-same-collaborator-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(locator).toHaveClass(expected) failed
+
+    Locator: locator('#modal')
+    Expected pattern: /open/
+    Received string:  "modal-backdrop"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toHaveClass" locator('#modal') with timeout 5000ms
+      - waiting for locator('#modal')
+        14 × locator resolved to <div id="modal" aria-hidden="true" class="modal-backdrop">…</div>
+           - unexpected value "modal-backdrop"
+
+
+      27 |     await expect(newAppointment).toBeVisible();
+      28 |     await newAppointment.click();
+    > 29 |     await expect(page.locator("#modal")).toHaveClass(/open/);
+         |                                          ^
+      30 |     await page.locator("#appointment-customer").selectOption({ label: "Sofia Rinaldi" });
+      31 |     await page.locator("#appointment-service").selectOption("Piega");
+      32 |     await page.locator("#appointment-date").fill("2026-11-30");
+        at /home/runner/work/demo-Spotly/demo-Spotly/tests/e2e/demo.spec.js:29:42
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--61a07-s-for-the-same-collaborator-chromium-retry1/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--61a07-s-for-the-same-collaborator-chromium-retry1/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Spotly-Business-demo--61a07-s-for-the-same-collaborator-chromium-retry1/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--61a07-s-for-the-same-collaborator-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Spotly-Business-demo--61a07-s-for-the-same-collaborator-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(locator).toHaveClass(expected) failed
+
+    Locator: locator('#modal')
+    Expected pattern: /open/
+    Received string:  "modal-backdrop"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toHaveClass" locator('#modal') with timeout 5000ms
+      - waiting for locator('#modal')
+        14 × locator resolved to <div id="modal" aria-hidden="true" class="modal-backdrop">…</div>
+           - unexpected value "modal-backdrop"
+
+
+      27 |     await expect(newAppointment).toBeVisible();
+      28 |     await newAppointment.click();
+    > 29 |     await expect(page.locator("#modal")).toHaveClass(/open/);
+         |                                          ^
+      30 |     await page.locator("#appointment-customer").selectOption({ label: "Sofia Rinaldi" });
+      31 |     await page.locator("#appointment-service").selectOption("Piega");
+      32 |     await page.locator("#appointment-date").fill("2026-11-30");
+        at /home/runner/work/demo-Spotly/demo-Spotly/tests/e2e/demo.spec.js:29:42
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--61a07-s-for-the-same-collaborator-chromium-retry2/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--61a07-s-for-the-same-collaborator-chromium-retry2/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Spotly-Business-demo--61a07-s-for-the-same-collaborator-chromium-retry2/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--61a07-s-for-the-same-collaborator-chromium-retry2/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Spotly-Business-demo--61a07-s-for-the-same-collaborator-chromium-retry2/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  2) [chromium] › tests/e2e/demo.spec.js:40:3 › Spotly Business demo › allows adjacent appointments and rejects appointments outside business hours 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: locator.selectOption: Test timeout of 30000ms exceeded.
+    Browser logs:
+
+    <launching> /home/runner/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headless-shell --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,HttpsUpgrades,HttpsFirstBalancedModeAutoEnable,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,AvoidCorsURLLoaderRestartOnRedirect,TcpPortRandomizationWin,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,PreconnectToSearch,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface,SkipListAccountsWithoutGaiaCookies --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --enable-unsafe-swiftshader --edge-skip-compat-layer-relaunch --disable-stack-profiler --disable-infobars --disable-sync --do-not-de-elevate --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=/tmp/playwright_chromiumdev_profile-MYt7Iw --remote-debugging-pipe --no-startup-window
+    <launched> pid=2906
+    [pid=2906][err] [1201/134923.825276:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=2906][err] [1201/134923.825329:WARNING:dbus/object_proxy.cc:439] Failed to connect to NameOwnerChanged signal for object: /org/freedesktop/portal/desktop
+    [pid=2906][err] [1201/134923.825349:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=2906][err] [1201/134923.825361:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=2906][err] [1201/134923.828542:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=2906][err] [1201/134923.844780:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+    [pid=2906][err] [1201/134923.846334:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=2906][err] [1201/134923.853197:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+    [pid=2906][err] [1201/134923.889266:WARNING:media/gpu/vaapi/vaapi_wrapper.cc:1651] drmGetDevices2() has not found any devices
+    [pid=2906][err] [1201/134923.896301:WARNING:sandbox/policy/linux/sandbox_linux.cc:406] InitializeSandbox() called with multiple threads in process gpu-process.
+    [pid=2906][err] [1201/134924.252537:INFO:CONSOLE:41] "Uncaught TypeError: Cannot read properties of null (reading 'length')", source: file:///home/runner/work/demo-Spotly/demo-Spotly/app.js (41)
+    [pid=2906] <gracefully close start>
+    Call log:
+      - waiting for locator('#appointment-form [name="customer"]')
+        - locator resolved to <select required="" name="customer" id="appointment-customer">…</select>
+      - attempting select option action
+        2 × waiting for element to be visible and enabled
+          - element is not visible
+        - retrying select option action
+        - waiting 20ms
+        2 × waiting for element to be visible and enabled
+          - element is not visible
+        - retrying select option action
+          - waiting 100ms
+        60 × waiting for element to be visible and enabled
+           - element is not visible
+         - retrying select option action
+           - waiting 500ms
+        - waiting for element to be visible and enabled
+
+
+      41 |     await page.goto(businessUrl);
+      42 |     await page.locator('#view-overview [data-action="new-appointment"]').click();
+    > 43 |     await page.locator('#appointment-form [name="customer"]').selectOption("Sofia Rinaldi");
+         |                                                               ^
+      44 |     await page.locator('#appointment-form [name="service"]').selectOption("Piega");
+      45 |     await page.locator('#appointment-form [name="date"]').fill("2026-11-30");
+      46 |     await page.locator('#appointment-form [name="time"]').fill("09:45");
+        at /home/runner/work/demo-Spotly/demo-Spotly/tests/e2e/demo.spec.js:43:63
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--14bac-ents-outside-business-hours-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--14bac-ents-outside-business-hours-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Spotly-Business-demo--14bac-ents-outside-business-hours-chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--14bac-ents-outside-business-hours-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Spotly-Business-demo--14bac-ents-outside-business-hours-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Test timeout of 30000ms exceeded.
+
+    Error: locator.selectOption: Test timeout of 30000ms exceeded.
+    Browser logs:
+
+    <launching> /home/runner/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headless-shell --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,HttpsUpgrades,HttpsFirstBalancedModeAutoEnable,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,AvoidCorsURLLoaderRestartOnRedirect,TcpPortRandomizationWin,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,PreconnectToSearch,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface,SkipListAccountsWithoutGaiaCookies --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --enable-unsafe-swiftshader --edge-skip-compat-layer-relaunch --disable-stack-profiler --disable-infobars --disable-sync --do-not-de-elevate --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=/tmp/playwright_chromiumdev_profile-Nj6pOK --remote-debugging-pipe --no-startup-window
+    <launched> pid=2999
+    [pid=2999][err] [1201/134955.418881:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=2999][err] [1201/134955.418932:WARNING:dbus/object_proxy.cc:439] Failed to connect to NameOwnerChanged signal for object: /org/freedesktop/portal/desktop
+    [pid=2999][err] [1201/134955.418940:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=2999][err] [1201/134955.418966:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=2999][err] [1201/134955.419047:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=2999][err] [1201/134955.434322:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+    [pid=2999][err] [1201/134955.439050:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=2999][err] [1201/134955.441085:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+    [pid=2999][err] [1201/134955.481454:WARNING:media/gpu/vaapi/vaapi_wrapper.cc:1651] drmGetDevices2() has not found any devices
+    [pid=2999][err] [1201/134955.488326:WARNING:sandbox/policy/linux/sandbox_linux.cc:406] InitializeSandbox() called with multiple threads in process gpu-process.
+    [pid=2999][err] [1201/134955.850787:INFO:CONSOLE:41] "Uncaught TypeError: Cannot read properties of null (reading 'length')", source: file:///home/runner/work/demo-Spotly/demo-Spotly/app.js (41)
+    [pid=2999] <gracefully close start>
+    Call log:
+      - waiting for locator('#appointment-form [name="customer"]')
+        - locator resolved to <select required="" name="customer" id="appointment-customer">…</select>
+      - attempting select option action
+        2 × waiting for element to be visible and enabled
+          - element is not visible
+        - retrying select option action
+        - waiting 20ms
+        2 × waiting for element to be visible and enabled
+          - element is not visible
+        - retrying select option action
+          - waiting 100ms
+        60 × waiting for element to be visible and enabled
+           - element is not visible
+         - retrying select option action
+           - waiting 500ms
+        - waiting for element to be visible and enabled
+
+
+      41 |     await page.goto(businessUrl);
+      42 |     await page.locator('#view-overview [data-action="new-appointment"]').click();
+    > 43 |     await page.locator('#appointment-form [name="customer"]').selectOption("Sofia Rinaldi");
+         |                                                               ^
+      44 |     await page.locator('#appointment-form [name="service"]').selectOption("Piega");
+      45 |     await page.locator('#appointment-form [name="date"]').fill("2026-11-30");
+      46 |     await page.locator('#appointment-form [name="time"]').fill("09:45");
+        at /home/runner/work/demo-Spotly/demo-Spotly/tests/e2e/demo.spec.js:43:63
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--14bac-ents-outside-business-hours-chromium-retry1/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--14bac-ents-outside-business-hours-chromium-retry1/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Spotly-Business-demo--14bac-ents-outside-business-hours-chromium-retry1/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--14bac-ents-outside-business-hours-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Spotly-Business-demo--14bac-ents-outside-business-hours-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Test timeout of 30000ms exceeded.
+
+    Error: locator.selectOption: Test timeout of 30000ms exceeded.
+    Browser logs:
+
+    <launching> /home/runner/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headless-shell --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,HttpsUpgrades,HttpsFirstBalancedModeAutoEnable,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,AvoidCorsURLLoaderRestartOnRedirect,TcpPortRandomizationWin,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,PreconnectToSearch,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface,SkipListAccountsWithoutGaiaCookies --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --enable-unsafe-swiftshader --edge-skip-compat-layer-relaunch --disable-stack-profiler --disable-infobars --disable-sync --do-not-de-elevate --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=/tmp/playwright_chromiumdev_profile-6ltUrD --remote-debugging-pipe --no-startup-window
+    <launched> pid=3099
+    [pid=3099][err] [1201/135027.039415:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=3099][err] [1201/135027.041923:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=3099][err] [1201/135027.041939:WARNING:dbus/object_proxy.cc:439] Failed to connect to NameOwnerChanged signal for object: /org/freedesktop/portal/desktop
+    [pid=3099][err] [1201/135027.041965:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=3099][err] [1201/135027.041972:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=3099][err] [1201/135027.063472:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+    [pid=3099][err] [1201/135027.063558:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=3099][err] [1201/135027.073767:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+    [pid=3099][err] [1201/135027.088474:WARNING:media/gpu/vaapi/vaapi_wrapper.cc:1651] drmGetDevices2() has not found any devices
+    [pid=3099][err] [1201/135027.092637:WARNING:sandbox/policy/linux/sandbox_linux.cc:406] InitializeSandbox() called with multiple threads in process gpu-process.
+    [pid=3099][err] [1201/135027.494038:INFO:CONSOLE:41] "Uncaught TypeError: Cannot read properties of null (reading 'length')", source: file:///home/runner/work/demo-Spotly/demo-Spotly/app.js (41)
+    [pid=3099] <gracefully close start>
+    Call log:
+      - waiting for locator('#appointment-form [name="customer"]')
+        - locator resolved to <select required="" name="customer" id="appointment-customer">…</select>
+      - attempting select option action
+        2 × waiting for element to be visible and enabled
+          - element is not visible
+        - retrying select option action
+        - waiting 20ms
+        2 × waiting for element to be visible and enabled
+          - element is not visible
+        - retrying select option action
+          - waiting 100ms
+        60 × waiting for element to be visible and enabled
+           - element is not visible
+         - retrying select option action
+           - waiting 500ms
+        - waiting for element to be visible and enabled
+
+
+      41 |     await page.goto(businessUrl);
+      42 |     await page.locator('#view-overview [data-action="new-appointment"]').click();
+    > 43 |     await page.locator('#appointment-form [name="customer"]').selectOption("Sofia Rinaldi");
+         |                                                               ^
+      44 |     await page.locator('#appointment-form [name="service"]').selectOption("Piega");
+      45 |     await page.locator('#appointment-form [name="date"]').fill("2026-11-30");
+      46 |     await page.locator('#appointment-form [name="time"]').fill("09:45");
+        at /home/runner/work/demo-Spotly/demo-Spotly/tests/e2e/demo.spec.js:43:63
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--14bac-ents-outside-business-hours-chromium-retry2/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--14bac-ents-outside-business-hours-chromium-retry2/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Spotly-Business-demo--14bac-ents-outside-business-hours-chromium-retry2/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--14bac-ents-outside-business-hours-chromium-retry2/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Spotly-Business-demo--14bac-ents-outside-business-hours-chromium-retry2/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  3) [chromium] › tests/e2e/demo.spec.js:60:3 › Spotly Business demo › customer validation accepts only synthetic emails and rejects duplicate names 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: locator.fill: Test timeout of 30000ms exceeded.
+    Browser logs:
+
+    <launching> /home/runner/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headless-shell --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,HttpsUpgrades,HttpsFirstBalancedModeAutoEnable,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,AvoidCorsURLLoaderRestartOnRedirect,TcpPortRandomizationWin,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,PreconnectToSearch,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface,SkipListAccountsWithoutGaiaCookies --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --enable-unsafe-swiftshader --edge-skip-compat-layer-relaunch --disable-stack-profiler --disable-infobars --disable-sync --do-not-de-elevate --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=/tmp/playwright_chromiumdev_profile-SgXfp9 --remote-debugging-pipe --no-startup-window
+    <launched> pid=3191
+    [pid=3191][err] [1201/135058.644210:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=3191][err] [1201/135058.645122:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=3191][err] [1201/135058.645130:WARNING:dbus/object_proxy.cc:439] Failed to connect to NameOwnerChanged signal for object: /org/freedesktop/portal/desktop
+    [pid=3191][err] [1201/135058.645141:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=3191][err] [1201/135058.645148:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=3191][err] [1201/135058.656867:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+    [pid=3191][err] [1201/135058.657642:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=3191][err] [1201/135058.665969:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+    [pid=3191][err] [1201/135058.710028:WARNING:media/gpu/vaapi/vaapi_wrapper.cc:1651] drmGetDevices2() has not found any devices
+    [pid=3191][err] [1201/135058.713796:WARNING:sandbox/policy/linux/sandbox_linux.cc:406] InitializeSandbox() called with multiple threads in process gpu-process.
+    [pid=3191][err] [1201/135059.132959:INFO:CONSOLE:41] "Uncaught TypeError: Cannot read properties of null (reading 'length')", source: file:///home/runner/work/demo-Spotly/demo-Spotly/app.js (41)
+    [pid=3191] <gracefully close start>
+    Call log:
+      - waiting for locator('#customer-form [name="name"]')
+        - locator resolved to <input name="name" required="" maxlength="60" placeholder="Es. Alex Demo"/>
+        - fill("Cliente Prova")
+      - attempting fill action
+        2 × waiting for element to be visible, enabled and editable
+          - element is not visible
+        - retrying fill action
+        - waiting 20ms
+        2 × waiting for element to be visible, enabled and editable
+          - element is not visible
+        - retrying fill action
+          - waiting 100ms
+        60 × waiting for element to be visible, enabled and editable
+           - element is not visible
+         - retrying fill action
+           - waiting 500ms
+        - waiting for element to be visible, enabled and editable
+
+
+      62 |     await page.locator('.nav-item[data-view="customers"]').click();
+      63 |     await page.locator("#add-customer").click();
+    > 64 |     await page.locator('#customer-form [name="name"]').fill("Cliente Prova");
+         |                                                        ^
+      65 |     const emailField = page.locator('#customer-form [name="email"]');
+      66 |     await emailField.fill("persona@gmail.com");
+      67 |     expect(await emailField.evaluate(element => element.checkValidity())).toBe(false);
+        at /home/runner/work/demo-Spotly/demo-Spotly/tests/e2e/demo.spec.js:64:56
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--2dd4c-and-rejects-duplicate-names-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--2dd4c-and-rejects-duplicate-names-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Spotly-Business-demo--2dd4c-and-rejects-duplicate-names-chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--2dd4c-and-rejects-duplicate-names-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Spotly-Business-demo--2dd4c-and-rejects-duplicate-names-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Test timeout of 30000ms exceeded.
+
+    Error: locator.fill: Test timeout of 30000ms exceeded.
+    Browser logs:
+
+    <launching> /home/runner/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headless-shell --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,HttpsUpgrades,HttpsFirstBalancedModeAutoEnable,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,AvoidCorsURLLoaderRestartOnRedirect,TcpPortRandomizationWin,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,PreconnectToSearch,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface,SkipListAccountsWithoutGaiaCookies --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --enable-unsafe-swiftshader --edge-skip-compat-layer-relaunch --disable-stack-profiler --disable-infobars --disable-sync --do-not-de-elevate --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=/tmp/playwright_chromiumdev_profile-ZzJsIG --remote-debugging-pipe --no-startup-window
+    <launched> pid=3282
+    [pid=3282][err] [1201/135130.294416:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=3282][err] [1201/135130.295047:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=3282][err] [1201/135130.295055:WARNING:dbus/object_proxy.cc:439] Failed to connect to NameOwnerChanged signal for object: /org/freedesktop/portal/desktop
+    [pid=3282][err] [1201/135130.295065:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=3282][err] [1201/135130.295072:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=3282][err] [1201/135130.311803:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+    [pid=3282][err] [1201/135130.313414:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=3282][err] [1201/135130.319096:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+    [pid=3282][err] [1201/135130.350134:WARNING:media/gpu/vaapi/vaapi_wrapper.cc:1651] drmGetDevices2() has not found any devices
+    [pid=3282][err] [1201/135130.353745:WARNING:sandbox/policy/linux/sandbox_linux.cc:406] InitializeSandbox() called with multiple threads in process gpu-process.
+    [pid=3282][err] [1201/135130.792001:INFO:CONSOLE:41] "Uncaught TypeError: Cannot read properties of null (reading 'length')", source: file:///home/runner/work/demo-Spotly/demo-Spotly/app.js (41)
+    [pid=3282] <gracefully close start>
+    Call log:
+      - waiting for locator('#customer-form [name="name"]')
+        - locator resolved to <input name="name" required="" maxlength="60" placeholder="Es. Alex Demo"/>
+        - fill("Cliente Prova")
+      - attempting fill action
+        2 × waiting for element to be visible, enabled and editable
+          - element is not visible
+        - retrying fill action
+        - waiting 20ms
+        2 × waiting for element to be visible, enabled and editable
+          - element is not visible
+        - retrying fill action
+          - waiting 100ms
+        60 × waiting for element to be visible, enabled and editable
+           - element is not visible
+         - retrying fill action
+           - waiting 500ms
+        - waiting for element to be visible, enabled and editable
+
+
+      62 |     await page.locator('.nav-item[data-view="customers"]').click();
+      63 |     await page.locator("#add-customer").click();
+    > 64 |     await page.locator('#customer-form [name="name"]').fill("Cliente Prova");
+         |                                                        ^
+      65 |     const emailField = page.locator('#customer-form [name="email"]');
+      66 |     await emailField.fill("persona@gmail.com");
+      67 |     expect(await emailField.evaluate(element => element.checkValidity())).toBe(false);
+        at /home/runner/work/demo-Spotly/demo-Spotly/tests/e2e/demo.spec.js:64:56
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--2dd4c-and-rejects-duplicate-names-chromium-retry1/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--2dd4c-and-rejects-duplicate-names-chromium-retry1/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Spotly-Business-demo--2dd4c-and-rejects-duplicate-names-chromium-retry1/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--2dd4c-and-rejects-duplicate-names-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Spotly-Business-demo--2dd4c-and-rejects-duplicate-names-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Test timeout of 30000ms exceeded.
+
+    Error: locator.fill: Test timeout of 30000ms exceeded.
+    Browser logs:
+
+    <launching> /home/runner/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headless-shell --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,HttpsUpgrades,HttpsFirstBalancedModeAutoEnable,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,AvoidCorsURLLoaderRestartOnRedirect,TcpPortRandomizationWin,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,PreconnectToSearch,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface,SkipListAccountsWithoutGaiaCookies --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --enable-unsafe-swiftshader --edge-skip-compat-layer-relaunch --disable-stack-profiler --disable-infobars --disable-sync --do-not-de-elevate --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=/tmp/playwright_chromiumdev_profile-A8MSb8 --remote-debugging-pipe --no-startup-window
+    <launched> pid=3374
+    [pid=3374][err] [1201/135201.899260:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=3374][err] [1201/135201.899312:WARNING:dbus/object_proxy.cc:439] Failed to connect to NameOwnerChanged signal for object: /org/freedesktop/portal/desktop
+    [pid=3374][err] [1201/135201.899328:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=3374][err] [1201/135201.899339:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=3374][err] [1201/135201.901133:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=3374][err] [1201/135201.919227:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+    [pid=3374][err] [1201/135201.920522:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=3374][err] [1201/135201.924862:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+    [pid=3374][err] [1201/135201.976457:WARNING:media/gpu/vaapi/vaapi_wrapper.cc:1651] drmGetDevices2() has not found any devices
+    [pid=3374][err] [1201/135201.986523:WARNING:sandbox/policy/linux/sandbox_linux.cc:406] InitializeSandbox() called with multiple threads in process gpu-process.
+    [pid=3374][err] [1201/135202.397241:INFO:CONSOLE:41] "Uncaught TypeError: Cannot read properties of null (reading 'length')", source: file:///home/runner/work/demo-Spotly/demo-Spotly/app.js (41)
+    [pid=3374] <gracefully close start>
+    Call log:
+      - waiting for locator('#customer-form [name="name"]')
+        - locator resolved to <input name="name" required="" maxlength="60" placeholder="Es. Alex Demo"/>
+        - fill("Cliente Prova")
+      - attempting fill action
+        2 × waiting for element to be visible, enabled and editable
+          - element is not visible
+        - retrying fill action
+        - waiting 20ms
+        2 × waiting for element to be visible, enabled and editable
+          - element is not visible
+        - retrying fill action
+          - waiting 100ms
+        60 × waiting for element to be visible, enabled and editable
+           - element is not visible
+         - retrying fill action
+           - waiting 500ms
+        - waiting for element to be visible, enabled and editable
+
+
+      62 |     await page.locator('.nav-item[data-view="customers"]').click();
+      63 |     await page.locator("#add-customer").click();
+    > 64 |     await page.locator('#customer-form [name="name"]').fill("Cliente Prova");
+         |                                                        ^
+      65 |     const emailField = page.locator('#customer-form [name="email"]');
+      66 |     await emailField.fill("persona@gmail.com");
+      67 |     expect(await emailField.evaluate(element => element.checkValidity())).toBe(false);
+        at /home/runner/work/demo-Spotly/demo-Spotly/tests/e2e/demo.spec.js:64:56
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--2dd4c-and-rejects-duplicate-names-chromium-retry2/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--2dd4c-and-rejects-duplicate-names-chromium-retry2/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Spotly-Business-demo--2dd4c-and-rejects-duplicate-names-chromium-retry2/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--2dd4c-and-rejects-duplicate-names-chromium-retry2/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Spotly-Business-demo--2dd4c-and-rejects-duplicate-names-chromium-retry2/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  4) [chromium] › tests/e2e/demo.spec.js:80:3 › Spotly Business demo › loyalty redemption requires sufficient points and explicit confirmation 
+
+    Test timeout of 30000ms exceeded.
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--884d5-s-and-explicit-confirmation-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--884d5-s-and-explicit-confirmation-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Spotly-Business-demo--884d5-s-and-explicit-confirmation-chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--884d5-s-and-explicit-confirmation-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Spotly-Business-demo--884d5-s-and-explicit-confirmation-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Test timeout of 30000ms exceeded.
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--884d5-s-and-explicit-confirmation-chromium-retry1/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--884d5-s-and-explicit-confirmation-chromium-retry1/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Spotly-Business-demo--884d5-s-and-explicit-confirmation-chromium-retry1/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--884d5-s-and-explicit-confirmation-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Spotly-Business-demo--884d5-s-and-explicit-confirmation-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Test timeout of 30000ms exceeded.
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--884d5-s-and-explicit-confirmation-chromium-retry2/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--884d5-s-and-explicit-confirmation-chromium-retry2/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Spotly-Business-demo--884d5-s-and-explicit-confirmation-chromium-retry2/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--884d5-s-and-explicit-confirmation-chromium-retry2/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Spotly-Business-demo--884d5-s-and-explicit-confirmation-chromium-retry2/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  5) [chromium] › tests/e2e/demo.spec.js:92:3 › Spotly Business demo › reset restores seeded data and local navigation works on mobile viewport 
+
+    Test timeout of 30000ms exceeded.
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--48dcf-on-works-on-mobile-viewport-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--48dcf-on-works-on-mobile-viewport-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Spotly-Business-demo--48dcf-on-works-on-mobile-viewport-chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--48dcf-on-works-on-mobile-viewport-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Spotly-Business-demo--48dcf-on-works-on-mobile-viewport-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Test timeout of 30000ms exceeded.
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--48dcf-on-works-on-mobile-viewport-chromium-retry1/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--48dcf-on-works-on-mobile-viewport-chromium-retry1/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Spotly-Business-demo--48dcf-on-works-on-mobile-viewport-chromium-retry1/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--48dcf-on-works-on-mobile-viewport-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Spotly-Business-demo--48dcf-on-works-on-mobile-viewport-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Test timeout of 30000ms exceeded.
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--48dcf-on-works-on-mobile-viewport-chromium-retry2/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--48dcf-on-works-on-mobile-viewport-chromium-retry2/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Spotly-Business-demo--48dcf-on-works-on-mobile-viewport-chromium-retry2/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--48dcf-on-works-on-mobile-viewport-chromium-retry2/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Spotly-Business-demo--48dcf-on-works-on-mobile-viewport-chromium-retry2/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  6) [chromium] › tests/e2e/demo.spec.js:126:3 › Restaurant demo › loads menu and creates a synthetic reservation 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 3
+
+    - Array []
+    + Array [
+    +   "e.target.reset is not a function",
+    + ]
+
+      137 |     await expect(page.locator("#booking-count")).toHaveText("5");
+      138 |     await expect(page.locator("#covers-count")).toHaveText("16");
+    > 139 |     expect(errors).toEqual([]);
+          |                    ^
+      140 |   });
+      141 |
+      142 |   test("enforces same-time demo capacity and supports reset", async ({ page }) => {
+        at /home/runner/work/demo-Spotly/demo-Spotly/tests/e2e/demo.spec.js:139:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Restaurant-demo-loads-ccbdf-tes-a-synthetic-reservation-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Restaurant-demo-loads-ccbdf-tes-a-synthetic-reservation-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Restaurant-demo-loads-ccbdf-tes-a-synthetic-reservation-chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Restaurant-demo-loads-ccbdf-tes-a-synthetic-reservation-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Restaurant-demo-loads-ccbdf-tes-a-synthetic-reservation-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 3
+
+    - Array []
+    + Array [
+    +   "e.target.reset is not a function",
+    + ]
+
+      137 |     await expect(page.locator("#booking-count")).toHaveText("5");
+      138 |     await expect(page.locator("#covers-count")).toHaveText("16");
+    > 139 |     expect(errors).toEqual([]);
+          |                    ^
+      140 |   });
+      141 |
+      142 |   test("enforces same-time demo capacity and supports reset", async ({ page }) => {
+        at /home/runner/work/demo-Spotly/demo-Spotly/tests/e2e/demo.spec.js:139:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Restaurant-demo-loads-ccbdf-tes-a-synthetic-reservation-chromium-retry1/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Restaurant-demo-loads-ccbdf-tes-a-synthetic-reservation-chromium-retry1/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Restaurant-demo-loads-ccbdf-tes-a-synthetic-reservation-chromium-retry1/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Restaurant-demo-loads-ccbdf-tes-a-synthetic-reservation-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Restaurant-demo-loads-ccbdf-tes-a-synthetic-reservation-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 3
+
+    - Array []
+    + Array [
+    +   "e.target.reset is not a function",
+    + ]
+
+      137 |     await expect(page.locator("#booking-count")).toHaveText("5");
+      138 |     await expect(page.locator("#covers-count")).toHaveText("16");
+    > 139 |     expect(errors).toEqual([]);
+          |                    ^
+      140 |   });
+      141 |
+      142 |   test("enforces same-time demo capacity and supports reset", async ({ page }) => {
+        at /home/runner/work/demo-Spotly/demo-Spotly/tests/e2e/demo.spec.js:139:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Restaurant-demo-loads-ccbdf-tes-a-synthetic-reservation-chromium-retry2/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Restaurant-demo-loads-ccbdf-tes-a-synthetic-reservation-chromium-retry2/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Restaurant-demo-loads-ccbdf-tes-a-synthetic-reservation-chromium-retry2/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Restaurant-demo-loads-ccbdf-tes-a-synthetic-reservation-chromium-retry2/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Restaurant-demo-loads-ccbdf-tes-a-synthetic-reservation-chromium-retry2/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  7) [chromium] › tests/e2e/demo.spec.js:176:3 › Beauty center demo › loads and creates a valid synthetic appointment 
+
+    Error: locator.fill: Error: Element is not an <input>, <textarea> or [contenteditable] element
+    Call log:
+      - waiting for locator('#customer')
+        - locator resolved to <select id="customer">…</select>
+        - fill("Cliente Test")
+      - attempting fill action
+        - waiting for element to be visible, enabled and editable
+
+
+      179 |     await page.goto(beautyUrl);
+      180 |     await expect(page.locator("body")).toContainText("AMBIENTE DIMOSTRATIVO");
+    > 181 |     await page.locator("#customer").fill("Cliente Test");
+          |                                     ^
+      182 |     await page.locator("#date").fill("2026-12-03");
+      183 |     await page.locator("#time").fill("15:30");
+      184 |     await page.locator("#staff").selectOption({ label: "Giulia" });
+        at /home/runner/work/demo-Spotly/demo-Spotly/tests/e2e/demo.spec.js:181:37
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Beauty-center-demo-lo-6b83b-valid-synthetic-appointment-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Beauty-center-demo-lo-6b83b-valid-synthetic-appointment-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Beauty-center-demo-lo-6b83b-valid-synthetic-appointment-chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Beauty-center-demo-lo-6b83b-valid-synthetic-appointment-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Beauty-center-demo-lo-6b83b-valid-synthetic-appointment-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: locator.fill: Error: Element is not an <input>, <textarea> or [contenteditable] element
+    Call log:
+      - waiting for locator('#customer')
+        - locator resolved to <select id="customer">…</select>
+        - fill("Cliente Test")
+      - attempting fill action
+        - waiting for element to be visible, enabled and editable
+
+
+      179 |     await page.goto(beautyUrl);
+      180 |     await expect(page.locator("body")).toContainText("AMBIENTE DIMOSTRATIVO");
+    > 181 |     await page.locator("#customer").fill("Cliente Test");
+          |                                     ^
+      182 |     await page.locator("#date").fill("2026-12-03");
+      183 |     await page.locator("#time").fill("15:30");
+      184 |     await page.locator("#staff").selectOption({ label: "Giulia" });
+        at /home/runner/work/demo-Spotly/demo-Spotly/tests/e2e/demo.spec.js:181:37
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Beauty-center-demo-lo-6b83b-valid-synthetic-appointment-chromium-retry1/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Beauty-center-demo-lo-6b83b-valid-synthetic-appointment-chromium-retry1/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Beauty-center-demo-lo-6b83b-valid-synthetic-appointment-chromium-retry1/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Beauty-center-demo-lo-6b83b-valid-synthetic-appointment-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Beauty-center-demo-lo-6b83b-valid-synthetic-appointment-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: locator.fill: Error: Element is not an <input>, <textarea> or [contenteditable] element
+    Call log:
+      - waiting for locator('#customer')
+        - locator resolved to <select id="customer">…</select>
+        - fill("Cliente Test")
+      - attempting fill action
+        - waiting for element to be visible, enabled and editable
+
+
+      179 |     await page.goto(beautyUrl);
+      180 |     await expect(page.locator("body")).toContainText("AMBIENTE DIMOSTRATIVO");
+    > 181 |     await page.locator("#customer").fill("Cliente Test");
+          |                                     ^
+      182 |     await page.locator("#date").fill("2026-12-03");
+      183 |     await page.locator("#time").fill("15:30");
+      184 |     await page.locator("#staff").selectOption({ label: "Giulia" });
+        at /home/runner/work/demo-Spotly/demo-Spotly/tests/e2e/demo.spec.js:181:37
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Beauty-center-demo-lo-6b83b-valid-synthetic-appointment-chromium-retry2/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Beauty-center-demo-lo-6b83b-valid-synthetic-appointment-chromium-retry2/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Beauty-center-demo-lo-6b83b-valid-synthetic-appointment-chromium-retry2/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Beauty-center-demo-lo-6b83b-valid-synthetic-appointment-chromium-retry2/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Beauty-center-demo-lo-6b83b-valid-synthetic-appointment-chromium-retry2/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  8) [chromium] › tests/e2e/demo.spec.js:191:3 › Beauty center demo › rejects overlapping appointments based on treatment duration 
+
+    Error: locator.fill: Error: Element is not an <input>, <textarea> or [contenteditable] element
+    Call log:
+      - waiting for locator('#customer')
+        - locator resolved to <select id="customer">…</select>
+        - fill("Cliente Test")
+      - attempting fill action
+        - waiting for element to be visible, enabled and editable
+
+
+      191 |   test("rejects overlapping appointments based on treatment duration", async ({ page }) => {
+      192 |     await page.goto(beautyUrl);
+    > 193 |     await page.locator("#customer").fill("Cliente Test");
+          |                                     ^
+      194 |     await page.locator("#date").fill("2026-11-30");
+      195 |     await page.locator("#time").fill("09:30");
+      196 |     await page.locator("#staff").selectOption({ label: "Giulia" });
+        at /home/runner/work/demo-Spotly/demo-Spotly/tests/e2e/demo.spec.js:193:37
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Beauty-center-demo-re-1b031-based-on-treatment-duration-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Beauty-center-demo-re-1b031-based-on-treatment-duration-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Beauty-center-demo-re-1b031-based-on-treatment-duration-chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Beauty-center-demo-re-1b031-based-on-treatment-duration-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Beauty-center-demo-re-1b031-based-on-treatment-duration-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: locator.fill: Error: Element is not an <input>, <textarea> or [contenteditable] element
+    Call log:
+      - waiting for locator('#customer')
+        - locator resolved to <select id="customer">…</select>
+        - fill("Cliente Test")
+      - attempting fill action
+        - waiting for element to be visible, enabled and editable
+
+
+      191 |   test("rejects overlapping appointments based on treatment duration", async ({ page }) => {
+      192 |     await page.goto(beautyUrl);
+    > 193 |     await page.locator("#customer").fill("Cliente Test");
+          |                                     ^
+      194 |     await page.locator("#date").fill("2026-11-30");
+      195 |     await page.locator("#time").fill("09:30");
+      196 |     await page.locator("#staff").selectOption({ label: "Giulia" });
+        at /home/runner/work/demo-Spotly/demo-Spotly/tests/e2e/demo.spec.js:193:37
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Beauty-center-demo-re-1b031-based-on-treatment-duration-chromium-retry1/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Beauty-center-demo-re-1b031-based-on-treatment-duration-chromium-retry1/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Beauty-center-demo-re-1b031-based-on-treatment-duration-chromium-retry1/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Beauty-center-demo-re-1b031-based-on-treatment-duration-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Beauty-center-demo-re-1b031-based-on-treatment-duration-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: locator.fill: Error: Element is not an <input>, <textarea> or [contenteditable] element
+    Call log:
+      - waiting for locator('#customer')
+        - locator resolved to <select id="customer">…</select>
+        - fill("Cliente Test")
+      - attempting fill action
+        - waiting for element to be visible, enabled and editable
+
+
+      191 |   test("rejects overlapping appointments based on treatment duration", async ({ page }) => {
+      192 |     await page.goto(beautyUrl);
+    > 193 |     await page.locator("#customer").fill("Cliente Test");
+          |                                     ^
+      194 |     await page.locator("#date").fill("2026-11-30");
+      195 |     await page.locator("#time").fill("09:30");
+      196 |     await page.locator("#staff").selectOption({ label: "Giulia" });
+        at /home/runner/work/demo-Spotly/demo-Spotly/tests/e2e/demo.spec.js:193:37
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Beauty-center-demo-re-1b031-based-on-treatment-duration-chromium-retry2/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Beauty-center-demo-re-1b031-based-on-treatment-duration-chromium-retry2/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Beauty-center-demo-re-1b031-based-on-treatment-duration-chromium-retry2/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Beauty-center-demo-re-1b031-based-on-treatment-duration-chromium-retry2/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Beauty-center-demo-re-1b031-based-on-treatment-duration-chromium-retry2/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  9) [mobile-chromium] › tests/e2e/demo.spec.js:11:3 › Spotly Business demo › loads all main views and has no runtime page errors 
+
+    Test timeout of 30000ms exceeded.
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--05af9--has-no-runtime-page-errors-mobile-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--05af9--has-no-runtime-page-errors-mobile-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Spotly-Business-demo--05af9--has-no-runtime-page-errors-mobile-chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--05af9--has-no-runtime-page-errors-mobile-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Spotly-Business-demo--05af9--has-no-runtime-page-errors-mobile-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Test timeout of 30000ms exceeded.
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--05af9--has-no-runtime-page-errors-mobile-chromium-retry1/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--05af9--has-no-runtime-page-errors-mobile-chromium-retry1/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Spotly-Business-demo--05af9--has-no-runtime-page-errors-mobile-chromium-retry1/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--05af9--has-no-runtime-page-errors-mobile-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Spotly-Business-demo--05af9--has-no-runtime-page-errors-mobile-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Test timeout of 30000ms exceeded.
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--05af9--has-no-runtime-page-errors-mobile-chromium-retry2/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--05af9--has-no-runtime-page-errors-mobile-chromium-retry2/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Spotly-Business-demo--05af9--has-no-runtime-page-errors-mobile-chromium-retry2/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--05af9--has-no-runtime-page-errors-mobile-chromium-retry2/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Spotly-Business-demo--05af9--has-no-runtime-page-errors-mobile-chromium-retry2/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  10) [mobile-chromium] › tests/e2e/demo.spec.js:23:3 › Spotly Business demo › rejects overlapping appointments for the same collaborator 
+
+    Error: expect(locator).toHaveClass(expected) failed
+
+    Locator: locator('#modal')
+    Expected pattern: /open/
+    Received string:  "modal-backdrop"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toHaveClass" locator('#modal') with timeout 5000ms
+      - waiting for locator('#modal')
+        14 × locator resolved to <div id="modal" aria-hidden="true" class="modal-backdrop">…</div>
+           - unexpected value "modal-backdrop"
+
+
+      27 |     await expect(newAppointment).toBeVisible();
+      28 |     await newAppointment.click();
+    > 29 |     await expect(page.locator("#modal")).toHaveClass(/open/);
+         |                                          ^
+      30 |     await page.locator("#appointment-customer").selectOption({ label: "Sofia Rinaldi" });
+      31 |     await page.locator("#appointment-service").selectOption("Piega");
+      32 |     await page.locator("#appointment-date").fill("2026-11-30");
+        at /home/runner/work/demo-Spotly/demo-Spotly/tests/e2e/demo.spec.js:29:42
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--61a07-s-for-the-same-collaborator-mobile-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--61a07-s-for-the-same-collaborator-mobile-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Spotly-Business-demo--61a07-s-for-the-same-collaborator-mobile-chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--61a07-s-for-the-same-collaborator-mobile-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Spotly-Business-demo--61a07-s-for-the-same-collaborator-mobile-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(locator).toHaveClass(expected) failed
+
+    Locator: locator('#modal')
+    Expected pattern: /open/
+    Received string:  "modal-backdrop"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toHaveClass" locator('#modal') with timeout 5000ms
+      - waiting for locator('#modal')
+        14 × locator resolved to <div id="modal" aria-hidden="true" class="modal-backdrop">…</div>
+           - unexpected value "modal-backdrop"
+
+
+      27 |     await expect(newAppointment).toBeVisible();
+      28 |     await newAppointment.click();
+    > 29 |     await expect(page.locator("#modal")).toHaveClass(/open/);
+         |                                          ^
+      30 |     await page.locator("#appointment-customer").selectOption({ label: "Sofia Rinaldi" });
+      31 |     await page.locator("#appointment-service").selectOption("Piega");
+      32 |     await page.locator("#appointment-date").fill("2026-11-30");
+        at /home/runner/work/demo-Spotly/demo-Spotly/tests/e2e/demo.spec.js:29:42
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--61a07-s-for-the-same-collaborator-mobile-chromium-retry1/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--61a07-s-for-the-same-collaborator-mobile-chromium-retry1/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Spotly-Business-demo--61a07-s-for-the-same-collaborator-mobile-chromium-retry1/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--61a07-s-for-the-same-collaborator-mobile-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Spotly-Business-demo--61a07-s-for-the-same-collaborator-mobile-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(locator).toHaveClass(expected) failed
+
+    Locator: locator('#modal')
+    Expected pattern: /open/
+    Received string:  "modal-backdrop"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toHaveClass" locator('#modal') with timeout 5000ms
+      - waiting for locator('#modal')
+        14 × locator resolved to <div id="modal" aria-hidden="true" class="modal-backdrop">…</div>
+           - unexpected value "modal-backdrop"
+
+
+      27 |     await expect(newAppointment).toBeVisible();
+      28 |     await newAppointment.click();
+    > 29 |     await expect(page.locator("#modal")).toHaveClass(/open/);
+         |                                          ^
+      30 |     await page.locator("#appointment-customer").selectOption({ label: "Sofia Rinaldi" });
+      31 |     await page.locator("#appointment-service").selectOption("Piega");
+      32 |     await page.locator("#appointment-date").fill("2026-11-30");
+        at /home/runner/work/demo-Spotly/demo-Spotly/tests/e2e/demo.spec.js:29:42
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--61a07-s-for-the-same-collaborator-mobile-chromium-retry2/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--61a07-s-for-the-same-collaborator-mobile-chromium-retry2/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Spotly-Business-demo--61a07-s-for-the-same-collaborator-mobile-chromium-retry2/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--61a07-s-for-the-same-collaborator-mobile-chromium-retry2/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Spotly-Business-demo--61a07-s-for-the-same-collaborator-mobile-chromium-retry2/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  11) [mobile-chromium] › tests/e2e/demo.spec.js:40:3 › Spotly Business demo › allows adjacent appointments and rejects appointments outside business hours 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: locator.selectOption: Test timeout of 30000ms exceeded.
+    Browser logs:
+
+    <launching> /home/runner/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headless-shell --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,HttpsUpgrades,HttpsFirstBalancedModeAutoEnable,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,AvoidCorsURLLoaderRestartOnRedirect,TcpPortRandomizationWin,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,PreconnectToSearch,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface,SkipListAccountsWithoutGaiaCookies --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --enable-unsafe-swiftshader --edge-skip-compat-layer-relaunch --disable-stack-profiler --disable-infobars --disable-sync --do-not-de-elevate --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=/tmp/playwright_chromiumdev_profile-1hqSdN --remote-debugging-pipe --no-startup-window
+    <launched> pid=5504
+    [pid=5504][err] [1201/135750.464390:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=5504][err] [1201/135750.464806:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=5504][err] [1201/135750.464820:WARNING:dbus/object_proxy.cc:439] Failed to connect to NameOwnerChanged signal for object: /org/freedesktop/portal/desktop
+    [pid=5504][err] [1201/135750.464827:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=5504][err] [1201/135750.464834:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=5504][err] [1201/135750.477413:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+    [pid=5504][err] [1201/135750.478063:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=5504][err] [1201/135750.481521:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+    [pid=5504][err] [1201/135750.530989:WARNING:media/gpu/vaapi/vaapi_wrapper.cc:1651] drmGetDevices2() has not found any devices
+    [pid=5504][err] [1201/135750.535335:WARNING:sandbox/policy/linux/sandbox_linux.cc:406] InitializeSandbox() called with multiple threads in process gpu-process.
+    [pid=5504][err] [1201/135750.867727:INFO:CONSOLE:41] "Uncaught TypeError: Cannot read properties of null (reading 'length')", source: file:///home/runner/work/demo-Spotly/demo-Spotly/app.js (41)
+    [pid=5504] <gracefully close start>
+    Call log:
+      - waiting for locator('#appointment-form [name="customer"]')
+        - locator resolved to <select required="" name="customer" id="appointment-customer">…</select>
+      - attempting select option action
+        2 × waiting for element to be visible and enabled
+          - element is not visible
+        - retrying select option action
+        - waiting 20ms
+        2 × waiting for element to be visible and enabled
+          - element is not visible
+        - retrying select option action
+          - waiting 100ms
+        60 × waiting for element to be visible and enabled
+           - element is not visible
+         - retrying select option action
+           - waiting 500ms
+        - waiting for element to be visible and enabled
+
+
+      41 |     await page.goto(businessUrl);
+      42 |     await page.locator('#view-overview [data-action="new-appointment"]').click();
+    > 43 |     await page.locator('#appointment-form [name="customer"]').selectOption("Sofia Rinaldi");
+         |                                                               ^
+      44 |     await page.locator('#appointment-form [name="service"]').selectOption("Piega");
+      45 |     await page.locator('#appointment-form [name="date"]').fill("2026-11-30");
+      46 |     await page.locator('#appointment-form [name="time"]').fill("09:45");
+        at /home/runner/work/demo-Spotly/demo-Spotly/tests/e2e/demo.spec.js:43:63
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--14bac-ents-outside-business-hours-mobile-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--14bac-ents-outside-business-hours-mobile-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Spotly-Business-demo--14bac-ents-outside-business-hours-mobile-chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--14bac-ents-outside-business-hours-mobile-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Spotly-Business-demo--14bac-ents-outside-business-hours-mobile-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Test timeout of 30000ms exceeded.
+
+    Error: locator.selectOption: Test timeout of 30000ms exceeded.
+    Browser logs:
+
+    <launching> /home/runner/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headless-shell --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,HttpsUpgrades,HttpsFirstBalancedModeAutoEnable,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,AvoidCorsURLLoaderRestartOnRedirect,TcpPortRandomizationWin,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,PreconnectToSearch,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface,SkipListAccountsWithoutGaiaCookies --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --enable-unsafe-swiftshader --edge-skip-compat-layer-relaunch --disable-stack-profiler --disable-infobars --disable-sync --do-not-de-elevate --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=/tmp/playwright_chromiumdev_profile-DhZZjM --remote-debugging-pipe --no-startup-window
+    <launched> pid=5596
+    [pid=5596][err] [1201/135821.939505:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=5596][err] [1201/135821.939558:WARNING:dbus/object_proxy.cc:439] Failed to connect to NameOwnerChanged signal for object: /org/freedesktop/portal/desktop
+    [pid=5596][err] [1201/135821.939571:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=5596][err] [1201/135821.939583:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=5596][err] [1201/135821.964017:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=5596][err] [1201/135821.969887:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+    [pid=5596][err] [1201/135821.969939:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=5596][err] [1201/135821.976661:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+    [pid=5596][err] [1201/135822.003352:WARNING:media/gpu/vaapi/vaapi_wrapper.cc:1651] drmGetDevices2() has not found any devices
+    [pid=5596][err] [1201/135822.008164:WARNING:sandbox/policy/linux/sandbox_linux.cc:406] InitializeSandbox() called with multiple threads in process gpu-process.
+    [pid=5596][err] [1201/135822.317664:INFO:CONSOLE:41] "Uncaught TypeError: Cannot read properties of null (reading 'length')", source: file:///home/runner/work/demo-Spotly/demo-Spotly/app.js (41)
+    [pid=5596] <gracefully close start>
+    Call log:
+      - waiting for locator('#appointment-form [name="customer"]')
+        - locator resolved to <select required="" name="customer" id="appointment-customer">…</select>
+      - attempting select option action
+        2 × waiting for element to be visible and enabled
+          - element is not visible
+        - retrying select option action
+        - waiting 20ms
+        2 × waiting for element to be visible and enabled
+          - element is not visible
+        - retrying select option action
+          - waiting 100ms
+        60 × waiting for element to be visible and enabled
+           - element is not visible
+         - retrying select option action
+           - waiting 500ms
+        - waiting for element to be visible and enabled
+
+
+      41 |     await page.goto(businessUrl);
+      42 |     await page.locator('#view-overview [data-action="new-appointment"]').click();
+    > 43 |     await page.locator('#appointment-form [name="customer"]').selectOption("Sofia Rinaldi");
+         |                                                               ^
+      44 |     await page.locator('#appointment-form [name="service"]').selectOption("Piega");
+      45 |     await page.locator('#appointment-form [name="date"]').fill("2026-11-30");
+      46 |     await page.locator('#appointment-form [name="time"]').fill("09:45");
+        at /home/runner/work/demo-Spotly/demo-Spotly/tests/e2e/demo.spec.js:43:63
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--14bac-ents-outside-business-hours-mobile-chromium-retry1/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--14bac-ents-outside-business-hours-mobile-chromium-retry1/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Spotly-Business-demo--14bac-ents-outside-business-hours-mobile-chromium-retry1/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--14bac-ents-outside-business-hours-mobile-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Spotly-Business-demo--14bac-ents-outside-business-hours-mobile-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Test timeout of 30000ms exceeded.
+
+    Error: locator.selectOption: Test timeout of 30000ms exceeded.
+    Browser logs:
+
+    <launching> /home/runner/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headless-shell --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,HttpsUpgrades,HttpsFirstBalancedModeAutoEnable,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,AvoidCorsURLLoaderRestartOnRedirect,TcpPortRandomizationWin,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,PreconnectToSearch,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface,SkipListAccountsWithoutGaiaCookies --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --enable-unsafe-swiftshader --edge-skip-compat-layer-relaunch --disable-stack-profiler --disable-infobars --disable-sync --do-not-de-elevate --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=/tmp/playwright_chromiumdev_profile-EzgspZ --remote-debugging-pipe --no-startup-window
+    <launched> pid=5694
+    [pid=5694][err] [1201/135853.415995:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=5694][err] [1201/135853.416413:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=5694][err] [1201/135853.416424:WARNING:dbus/object_proxy.cc:439] Failed to connect to NameOwnerChanged signal for object: /org/freedesktop/portal/desktop
+    [pid=5694][err] [1201/135853.416431:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=5694][err] [1201/135853.416438:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=5694][err] [1201/135853.421983:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+    [pid=5694][err] [1201/135853.422288:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=5694][err] [1201/135853.426327:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+    [pid=5694][err] [1201/135853.488668:WARNING:media/gpu/vaapi/vaapi_wrapper.cc:1651] drmGetDevices2() has not found any devices
+    [pid=5694][err] [1201/135853.492772:WARNING:sandbox/policy/linux/sandbox_linux.cc:406] InitializeSandbox() called with multiple threads in process gpu-process.
+    [pid=5694][err] [1201/135853.791512:INFO:CONSOLE:41] "Uncaught TypeError: Cannot read properties of null (reading 'length')", source: file:///home/runner/work/demo-Spotly/demo-Spotly/app.js (41)
+    [pid=5694] <gracefully close start>
+    Call log:
+      - waiting for locator('#appointment-form [name="customer"]')
+        - locator resolved to <select required="" name="customer" id="appointment-customer">…</select>
+      - attempting select option action
+        2 × waiting for element to be visible and enabled
+          - element is not visible
+        - retrying select option action
+        - waiting 20ms
+        2 × waiting for element to be visible and enabled
+          - element is not visible
+        - retrying select option action
+          - waiting 100ms
+        60 × waiting for element to be visible and enabled
+           - element is not visible
+         - retrying select option action
+           - waiting 500ms
+        - waiting for element to be visible and enabled
+
+
+      41 |     await page.goto(businessUrl);
+      42 |     await page.locator('#view-overview [data-action="new-appointment"]').click();
+    > 43 |     await page.locator('#appointment-form [name="customer"]').selectOption("Sofia Rinaldi");
+         |                                                               ^
+      44 |     await page.locator('#appointment-form [name="service"]').selectOption("Piega");
+      45 |     await page.locator('#appointment-form [name="date"]').fill("2026-11-30");
+      46 |     await page.locator('#appointment-form [name="time"]').fill("09:45");
+        at /home/runner/work/demo-Spotly/demo-Spotly/tests/e2e/demo.spec.js:43:63
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--14bac-ents-outside-business-hours-mobile-chromium-retry2/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--14bac-ents-outside-business-hours-mobile-chromium-retry2/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Spotly-Business-demo--14bac-ents-outside-business-hours-mobile-chromium-retry2/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--14bac-ents-outside-business-hours-mobile-chromium-retry2/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Spotly-Business-demo--14bac-ents-outside-business-hours-mobile-chromium-retry2/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  12) [mobile-chromium] › tests/e2e/demo.spec.js:60:3 › Spotly Business demo › customer validation accepts only synthetic emails and rejects duplicate names 
+
+    Test timeout of 30000ms exceeded.
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--2dd4c-and-rejects-duplicate-names-mobile-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--2dd4c-and-rejects-duplicate-names-mobile-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Spotly-Business-demo--2dd4c-and-rejects-duplicate-names-mobile-chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--2dd4c-and-rejects-duplicate-names-mobile-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Spotly-Business-demo--2dd4c-and-rejects-duplicate-names-mobile-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Test timeout of 30000ms exceeded.
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--2dd4c-and-rejects-duplicate-names-mobile-chromium-retry1/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--2dd4c-and-rejects-duplicate-names-mobile-chromium-retry1/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Spotly-Business-demo--2dd4c-and-rejects-duplicate-names-mobile-chromium-retry1/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--2dd4c-and-rejects-duplicate-names-mobile-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Spotly-Business-demo--2dd4c-and-rejects-duplicate-names-mobile-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Test timeout of 30000ms exceeded.
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--2dd4c-and-rejects-duplicate-names-mobile-chromium-retry2/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--2dd4c-and-rejects-duplicate-names-mobile-chromium-retry2/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Spotly-Business-demo--2dd4c-and-rejects-duplicate-names-mobile-chromium-retry2/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--2dd4c-and-rejects-duplicate-names-mobile-chromium-retry2/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Spotly-Business-demo--2dd4c-and-rejects-duplicate-names-mobile-chromium-retry2/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  13) [mobile-chromium] › tests/e2e/demo.spec.js:80:3 › Spotly Business demo › loyalty redemption requires sufficient points and explicit confirmation 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: locator.selectOption: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('#loyalty-customer')
+        - locator resolved to <select id="loyalty-customer">…</select>
+      - attempting select option action
+        2 × waiting for element to be visible and enabled
+          - element is not visible
+        - retrying select option action
+        - waiting 20ms
+        2 × waiting for element to be visible and enabled
+          - element is not visible
+        - retrying select option action
+          - waiting 100ms
+        60 × waiting for element to be visible and enabled
+           - element is not visible
+         - retrying select option action
+           - waiting 500ms
+        - waiting for element to be visible and enabled
+
+
+      80 |   test("loyalty redemption requires sufficient points and explicit confirmation", async ({ page }) => {
+      81 |     await page.goto(businessUrl);
+    > 82 |     await page.locator("#loyalty-customer").selectOption("4");
+         |                                             ^
+      83 |     page.once("dialog", dialog => dialog.dismiss());
+      84 |     await page.locator('[data-redeem="r3"]').click();
+      85 |     await expect(page.locator("#selected-customer-points")).toContainText("390");
+        at /home/runner/work/demo-Spotly/demo-Spotly/tests/e2e/demo.spec.js:82:45
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--884d5-s-and-explicit-confirmation-mobile-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--884d5-s-and-explicit-confirmation-mobile-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Spotly-Business-demo--884d5-s-and-explicit-confirmation-mobile-chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--884d5-s-and-explicit-confirmation-mobile-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Spotly-Business-demo--884d5-s-and-explicit-confirmation-mobile-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Test timeout of 30000ms exceeded.
+
+    Error: locator.selectOption: Test timeout of 30000ms exceeded.
+    Browser logs:
+
+    <launching> /home/runner/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headless-shell --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,HttpsUpgrades,HttpsFirstBalancedModeAutoEnable,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,AvoidCorsURLLoaderRestartOnRedirect,TcpPortRandomizationWin,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,PreconnectToSearch,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface,SkipListAccountsWithoutGaiaCookies --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --enable-unsafe-swiftshader --edge-skip-compat-layer-relaunch --disable-stack-profiler --disable-infobars --disable-sync --do-not-de-elevate --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=/tmp/playwright_chromiumdev_profile-SEL3Kt --remote-debugging-pipe --no-startup-window
+    <launched> pid=6145
+    [pid=6145][err] [1201/140130.970080:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=6145][err] [1201/140130.970129:WARNING:dbus/object_proxy.cc:439] Failed to connect to NameOwnerChanged signal for object: /org/freedesktop/portal/desktop
+    [pid=6145][err] [1201/140130.970146:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=6145][err] [1201/140130.970157:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=6145][err] [1201/140130.979352:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=6145][err] [1201/140130.985336:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+    [pid=6145][err] [1201/140130.985621:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=6145][err] [1201/140130.992684:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+    [pid=6145][err] [1201/140131.025616:WARNING:media/gpu/vaapi/vaapi_wrapper.cc:1651] drmGetDevices2() has not found any devices
+    [pid=6145][err] [1201/140131.028222:WARNING:sandbox/policy/linux/sandbox_linux.cc:406] InitializeSandbox() called with multiple threads in process gpu-process.
+    [pid=6145] <gracefully close start>
+    Call log:
+      - waiting for locator('#loyalty-customer')
+        - locator resolved to <select id="loyalty-customer">…</select>
+      - attempting select option action
+        2 × waiting for element to be visible and enabled
+          - element is not visible
+        - retrying select option action
+        - waiting 20ms
+        2 × waiting for element to be visible and enabled
+          - element is not visible
+        - retrying select option action
+          - waiting 100ms
+        60 × waiting for element to be visible and enabled
+           - element is not visible
+         - retrying select option action
+           - waiting 500ms
+        - waiting for element to be visible and enabled
+
+
+      80 |   test("loyalty redemption requires sufficient points and explicit confirmation", async ({ page }) => {
+      81 |     await page.goto(businessUrl);
+    > 82 |     await page.locator("#loyalty-customer").selectOption("4");
+         |                                             ^
+      83 |     page.once("dialog", dialog => dialog.dismiss());
+      84 |     await page.locator('[data-redeem="r3"]').click();
+      85 |     await expect(page.locator("#selected-customer-points")).toContainText("390");
+        at /home/runner/work/demo-Spotly/demo-Spotly/tests/e2e/demo.spec.js:82:45
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--884d5-s-and-explicit-confirmation-mobile-chromium-retry1/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--884d5-s-and-explicit-confirmation-mobile-chromium-retry1/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Spotly-Business-demo--884d5-s-and-explicit-confirmation-mobile-chromium-retry1/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--884d5-s-and-explicit-confirmation-mobile-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Spotly-Business-demo--884d5-s-and-explicit-confirmation-mobile-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Test timeout of 30000ms exceeded.
+
+    Error: locator.selectOption: Test timeout of 30000ms exceeded.
+    Browser logs:
+
+    <launching> /home/runner/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headless-shell --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,HttpsUpgrades,HttpsFirstBalancedModeAutoEnable,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,AvoidCorsURLLoaderRestartOnRedirect,TcpPortRandomizationWin,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,PreconnectToSearch,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface,SkipListAccountsWithoutGaiaCookies --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --enable-unsafe-swiftshader --edge-skip-compat-layer-relaunch --disable-stack-profiler --disable-infobars --disable-sync --do-not-de-elevate --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=/tmp/playwright_chromiumdev_profile-KL3cp3 --remote-debugging-pipe --no-startup-window
+    <launched> pid=6233
+    [pid=6233][err] [1201/140202.484858:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=6233][err] [1201/140202.484907:WARNING:dbus/object_proxy.cc:439] Failed to connect to NameOwnerChanged signal for object: /org/freedesktop/portal/desktop
+    [pid=6233][err] [1201/140202.484919:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=6233][err] [1201/140202.484932:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=6233][err] [1201/140202.489332:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=6233][err] [1201/140202.501227:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+    [pid=6233][err] [1201/140202.501555:ERROR:dbus/bus.cc:405] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are "tcp" and on UNIX "unix")
+    [pid=6233][err] [1201/140202.505591:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: 
+    [pid=6233][err] [1201/140202.563630:WARNING:media/gpu/vaapi/vaapi_wrapper.cc:1651] drmGetDevices2() has not found any devices
+    [pid=6233][err] [1201/140202.566942:WARNING:sandbox/policy/linux/sandbox_linux.cc:406] InitializeSandbox() called with multiple threads in process gpu-process.
+    [pid=6233] <gracefully close start>
+    Call log:
+      - waiting for locator('#loyalty-customer')
+        - locator resolved to <select id="loyalty-customer">…</select>
+      - attempting select option action
+        2 × waiting for element to be visible and enabled
+          - element is not visible
+        - retrying select option action
+        - waiting 20ms
+        2 × waiting for element to be visible and enabled
+          - element is not visible
+        - retrying select option action
+          - waiting 100ms
+        60 × waiting for element to be visible and enabled
+           - element is not visible
+         - retrying select option action
+           - waiting 500ms
+        - waiting for element to be visible and enabled
+
+
+      80 |   test("loyalty redemption requires sufficient points and explicit confirmation", async ({ page }) => {
+      81 |     await page.goto(businessUrl);
+    > 82 |     await page.locator("#loyalty-customer").selectOption("4");
+         |                                             ^
+      83 |     page.once("dialog", dialog => dialog.dismiss());
+      84 |     await page.locator('[data-redeem="r3"]').click();
+      85 |     await expect(page.locator("#selected-customer-points")).toContainText("390");
+        at /home/runner/work/demo-Spotly/demo-Spotly/tests/e2e/demo.spec.js:82:45
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--884d5-s-and-explicit-confirmation-mobile-chromium-retry2/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--884d5-s-and-explicit-confirmation-mobile-chromium-retry2/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Spotly-Business-demo--884d5-s-and-explicit-confirmation-mobile-chromium-retry2/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--884d5-s-and-explicit-confirmation-mobile-chromium-retry2/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Spotly-Business-demo--884d5-s-and-explicit-confirmation-mobile-chromium-retry2/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  14) [mobile-chromium] › tests/e2e/demo.spec.js:92:3 › Spotly Business demo › reset restores seeded data and local navigation works on mobile viewport 
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator:  locator('#stat-points')
+    Expected: "2.635"
+    Received: "2635"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveText" locator('#stat-points') with timeout 5000ms
+      - waiting for locator('#stat-points')
+        14 × locator resolved to <strong id="stat-points">2635</strong>
+           - unexpected value "2635"
+
+
+       96 |     await page.locator("#reset-button").click();
+       97 |     await expect(page.locator("#stat-customers")).toHaveText("5");
+    >  98 |     await expect(page.locator("#stat-points")).toHaveText("2.635");
+          |                                                ^
+       99 |   });
+      100 |
+      101 |   test("the demo has no external script, stylesheet or network dependency", async ({ page }) => {
+        at /home/runner/work/demo-Spotly/demo-Spotly/tests/e2e/demo.spec.js:98:48
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--48dcf-on-works-on-mobile-viewport-mobile-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--48dcf-on-works-on-mobile-viewport-mobile-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Spotly-Business-demo--48dcf-on-works-on-mobile-viewport-mobile-chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--48dcf-on-works-on-mobile-viewport-mobile-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Spotly-Business-demo--48dcf-on-works-on-mobile-viewport-mobile-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator:  locator('#stat-points')
+    Expected: "2.635"
+    Received: "2635"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveText" locator('#stat-points') with timeout 5000ms
+      - waiting for locator('#stat-points')
+        14 × locator resolved to <strong id="stat-points">2635</strong>
+           - unexpected value "2635"
+
+
+       96 |     await page.locator("#reset-button").click();
+       97 |     await expect(page.locator("#stat-customers")).toHaveText("5");
+    >  98 |     await expect(page.locator("#stat-points")).toHaveText("2.635");
+          |                                                ^
+       99 |   });
+      100 |
+      101 |   test("the demo has no external script, stylesheet or network dependency", async ({ page }) => {
+        at /home/runner/work/demo-Spotly/demo-Spotly/tests/e2e/demo.spec.js:98:48
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--48dcf-on-works-on-mobile-viewport-mobile-chromium-retry1/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--48dcf-on-works-on-mobile-viewport-mobile-chromium-retry1/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Spotly-Business-demo--48dcf-on-works-on-mobile-viewport-mobile-chromium-retry1/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--48dcf-on-works-on-mobile-viewport-mobile-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Spotly-Business-demo--48dcf-on-works-on-mobile-viewport-mobile-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(locator).toHaveText(expected) failed
+
+    Locator:  locator('#stat-points')
+    Expected: "2.635"
+    Received: "2635"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveText" locator('#stat-points') with timeout 5000ms
+      - waiting for locator('#stat-points')
+        14 × locator resolved to <strong id="stat-points">2635</strong>
+           - unexpected value "2635"
+
+
+       96 |     await page.locator("#reset-button").click();
+       97 |     await expect(page.locator("#stat-customers")).toHaveText("5");
+    >  98 |     await expect(page.locator("#stat-points")).toHaveText("2.635");
+          |                                                ^
+       99 |   });
+      100 |
+      101 |   test("the demo has no external script, stylesheet or network dependency", async ({ page }) => {
+        at /home/runner/work/demo-Spotly/demo-Spotly/tests/e2e/demo.spec.js:98:48
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--48dcf-on-works-on-mobile-viewport-mobile-chromium-retry2/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--48dcf-on-works-on-mobile-viewport-mobile-chromium-retry2/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Spotly-Business-demo--48dcf-on-works-on-mobile-viewport-mobile-chromium-retry2/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Spotly-Business-demo--48dcf-on-works-on-mobile-viewport-mobile-chromium-retry2/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Spotly-Business-demo--48dcf-on-works-on-mobile-viewport-mobile-chromium-retry2/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  15) [mobile-chromium] › tests/e2e/demo.spec.js:126:3 › Restaurant demo › loads menu and creates a synthetic reservation 
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 3
+
+    - Array []
+    + Array [
+    +   "e.target.reset is not a function",
+    + ]
+
+      137 |     await expect(page.locator("#booking-count")).toHaveText("5");
+      138 |     await expect(page.locator("#covers-count")).toHaveText("16");
+    > 139 |     expect(errors).toEqual([]);
+          |                    ^
+      140 |   });
+      141 |
+      142 |   test("enforces same-time demo capacity and supports reset", async ({ page }) => {
+        at /home/runner/work/demo-Spotly/demo-Spotly/tests/e2e/demo.spec.js:139:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Restaurant-demo-loads-ccbdf-tes-a-synthetic-reservation-mobile-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Restaurant-demo-loads-ccbdf-tes-a-synthetic-reservation-mobile-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Restaurant-demo-loads-ccbdf-tes-a-synthetic-reservation-mobile-chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Restaurant-demo-loads-ccbdf-tes-a-synthetic-reservation-mobile-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Restaurant-demo-loads-ccbdf-tes-a-synthetic-reservation-mobile-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 3
+
+    - Array []
+    + Array [
+    +   "e.target.reset is not a function",
+    + ]
+
+      137 |     await expect(page.locator("#booking-count")).toHaveText("5");
+      138 |     await expect(page.locator("#covers-count")).toHaveText("16");
+    > 139 |     expect(errors).toEqual([]);
+          |                    ^
+      140 |   });
+      141 |
+      142 |   test("enforces same-time demo capacity and supports reset", async ({ page }) => {
+        at /home/runner/work/demo-Spotly/demo-Spotly/tests/e2e/demo.spec.js:139:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Restaurant-demo-loads-ccbdf-tes-a-synthetic-reservation-mobile-chromium-retry1/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Restaurant-demo-loads-ccbdf-tes-a-synthetic-reservation-mobile-chromium-retry1/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Restaurant-demo-loads-ccbdf-tes-a-synthetic-reservation-mobile-chromium-retry1/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Restaurant-demo-loads-ccbdf-tes-a-synthetic-reservation-mobile-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Restaurant-demo-loads-ccbdf-tes-a-synthetic-reservation-mobile-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(received).toEqual(expected) // deep equality
+
+    - Expected  - 1
+    + Received  + 3
+
+    - Array []
+    + Array [
+    +   "e.target.reset is not a function",
+    + ]
+
+      137 |     await expect(page.locator("#booking-count")).toHaveText("5");
+      138 |     await expect(page.locator("#covers-count")).toHaveText("16");
+    > 139 |     expect(errors).toEqual([]);
+          |                    ^
+      140 |   });
+      141 |
+      142 |   test("enforces same-time demo capacity and supports reset", async ({ page }) => {
+        at /home/runner/work/demo-Spotly/demo-Spotly/tests/e2e/demo.spec.js:139:20
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Restaurant-demo-loads-ccbdf-tes-a-synthetic-reservation-mobile-chromium-retry2/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Restaurant-demo-loads-ccbdf-tes-a-synthetic-reservation-mobile-chromium-retry2/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Restaurant-demo-loads-ccbdf-tes-a-synthetic-reservation-mobile-chromium-retry2/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Restaurant-demo-loads-ccbdf-tes-a-synthetic-reservation-mobile-chromium-retry2/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Restaurant-demo-loads-ccbdf-tes-a-synthetic-reservation-mobile-chromium-retry2/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  16) [mobile-chromium] › tests/e2e/demo.spec.js:176:3 › Beauty center demo › loads and creates a valid synthetic appointment 
+
+    Error: locator.fill: Error: Element is not an <input>, <textarea> or [contenteditable] element
+    Call log:
+      - waiting for locator('#customer')
+        - locator resolved to <select id="customer">…</select>
+        - fill("Cliente Test")
+      - attempting fill action
+        - waiting for element to be visible, enabled and editable
+
+
+      179 |     await page.goto(beautyUrl);
+      180 |     await expect(page.locator("body")).toContainText("AMBIENTE DIMOSTRATIVO");
+    > 181 |     await page.locator("#customer").fill("Cliente Test");
+          |                                     ^
+      182 |     await page.locator("#date").fill("2026-12-03");
+      183 |     await page.locator("#time").fill("15:30");
+      184 |     await page.locator("#staff").selectOption({ label: "Giulia" });
+        at /home/runner/work/demo-Spotly/demo-Spotly/tests/e2e/demo.spec.js:181:37
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Beauty-center-demo-lo-6b83b-valid-synthetic-appointment-mobile-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Beauty-center-demo-lo-6b83b-valid-synthetic-appointment-mobile-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Beauty-center-demo-lo-6b83b-valid-synthetic-appointment-mobile-chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Beauty-center-demo-lo-6b83b-valid-synthetic-appointment-mobile-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Beauty-center-demo-lo-6b83b-valid-synthetic-appointment-mobile-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: locator.fill: Error: Element is not an <input>, <textarea> or [contenteditable] element
+    Call log:
+      - waiting for locator('#customer')
+        - locator resolved to <select id="customer">…</select>
+        - fill("Cliente Test")
+      - attempting fill action
+        - waiting for element to be visible, enabled and editable
+
+
+      179 |     await page.goto(beautyUrl);
+      180 |     await expect(page.locator("body")).toContainText("AMBIENTE DIMOSTRATIVO");
+    > 181 |     await page.locator("#customer").fill("Cliente Test");
+          |                                     ^
+      182 |     await page.locator("#date").fill("2026-12-03");
+      183 |     await page.locator("#time").fill("15:30");
+      184 |     await page.locator("#staff").selectOption({ label: "Giulia" });
+        at /home/runner/work/demo-Spotly/demo-Spotly/tests/e2e/demo.spec.js:181:37
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Beauty-center-demo-lo-6b83b-valid-synthetic-appointment-mobile-chromium-retry1/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Beauty-center-demo-lo-6b83b-valid-synthetic-appointment-mobile-chromium-retry1/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Beauty-center-demo-lo-6b83b-valid-synthetic-appointment-mobile-chromium-retry1/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Beauty-center-demo-lo-6b83b-valid-synthetic-appointment-mobile-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Beauty-center-demo-lo-6b83b-valid-synthetic-appointment-mobile-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: locator.fill: Error: Element is not an <input>, <textarea> or [contenteditable] element
+    Call log:
+      - waiting for locator('#customer')
+        - locator resolved to <select id="customer">…</select>
+        - fill("Cliente Test")
+      - attempting fill action
+        - waiting for element to be visible, enabled and editable
+
+
+      179 |     await page.goto(beautyUrl);
+      180 |     await expect(page.locator("body")).toContainText("AMBIENTE DIMOSTRATIVO");
+    > 181 |     await page.locator("#customer").fill("Cliente Test");
+          |                                     ^
+      182 |     await page.locator("#date").fill("2026-12-03");
+      183 |     await page.locator("#time").fill("15:30");
+      184 |     await page.locator("#staff").selectOption({ label: "Giulia" });
+        at /home/runner/work/demo-Spotly/demo-Spotly/tests/e2e/demo.spec.js:181:37
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Beauty-center-demo-lo-6b83b-valid-synthetic-appointment-mobile-chromium-retry2/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Beauty-center-demo-lo-6b83b-valid-synthetic-appointment-mobile-chromium-retry2/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Beauty-center-demo-lo-6b83b-valid-synthetic-appointment-mobile-chromium-retry2/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Beauty-center-demo-lo-6b83b-valid-synthetic-appointment-mobile-chromium-retry2/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Beauty-center-demo-lo-6b83b-valid-synthetic-appointment-mobile-chromium-retry2/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  17) [mobile-chromium] › tests/e2e/demo.spec.js:191:3 › Beauty center demo › rejects overlapping appointments based on treatment duration 
+
+    Error: locator.fill: Error: Element is not an <input>, <textarea> or [contenteditable] element
+    Call log:
+      - waiting for locator('#customer')
+        - locator resolved to <select id="customer">…</select>
+        - fill("Cliente Test")
+      - attempting fill action
+        - waiting for element to be visible, enabled and editable
+
+
+      191 |   test("rejects overlapping appointments based on treatment duration", async ({ page }) => {
+      192 |     await page.goto(beautyUrl);
+    > 193 |     await page.locator("#customer").fill("Cliente Test");
+          |                                     ^
+      194 |     await page.locator("#date").fill("2026-11-30");
+      195 |     await page.locator("#time").fill("09:30");
+      196 |     await page.locator("#staff").selectOption({ label: "Giulia" });
+        at /home/runner/work/demo-Spotly/demo-Spotly/tests/e2e/demo.spec.js:193:37
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Beauty-center-demo-re-1b031-based-on-treatment-duration-mobile-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Beauty-center-demo-re-1b031-based-on-treatment-duration-mobile-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Beauty-center-demo-re-1b031-based-on-treatment-duration-mobile-chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Beauty-center-demo-re-1b031-based-on-treatment-duration-mobile-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Beauty-center-demo-re-1b031-based-on-treatment-duration-mobile-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: locator.fill: Error: Element is not an <input>, <textarea> or [contenteditable] element
+    Call log:
+      - waiting for locator('#customer')
+        - locator resolved to <select id="customer">…</select>
+        - fill("Cliente Test")
+      - attempting fill action
+        - waiting for element to be visible, enabled and editable
+
+
+      191 |   test("rejects overlapping appointments based on treatment duration", async ({ page }) => {
+      192 |     await page.goto(beautyUrl);
+    > 193 |     await page.locator("#customer").fill("Cliente Test");
+          |                                     ^
+      194 |     await page.locator("#date").fill("2026-11-30");
+      195 |     await page.locator("#time").fill("09:30");
+      196 |     await page.locator("#staff").selectOption({ label: "Giulia" });
+        at /home/runner/work/demo-Spotly/demo-Spotly/tests/e2e/demo.spec.js:193:37
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Beauty-center-demo-re-1b031-based-on-treatment-duration-mobile-chromium-retry1/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Beauty-center-demo-re-1b031-based-on-treatment-duration-mobile-chromium-retry1/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Beauty-center-demo-re-1b031-based-on-treatment-duration-mobile-chromium-retry1/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Beauty-center-demo-re-1b031-based-on-treatment-duration-mobile-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Beauty-center-demo-re-1b031-based-on-treatment-duration-mobile-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: locator.fill: Error: Element is not an <input>, <textarea> or [contenteditable] element
+    Call log:
+      - waiting for locator('#customer')
+        - locator resolved to <select id="customer">…</select>
+        - fill("Cliente Test")
+      - attempting fill action
+        - waiting for element to be visible, enabled and editable
+
+
+      191 |   test("rejects overlapping appointments based on treatment duration", async ({ page }) => {
+      192 |     await page.goto(beautyUrl);
+    > 193 |     await page.locator("#customer").fill("Cliente Test");
+          |                                     ^
+      194 |     await page.locator("#date").fill("2026-11-30");
+      195 |     await page.locator("#time").fill("09:30");
+      196 |     await page.locator("#staff").selectOption({ label: "Giulia" });
+        at /home/runner/work/demo-Spotly/demo-Spotly/tests/e2e/demo.spec.js:193:37
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/demo-Beauty-center-demo-re-1b031-based-on-treatment-duration-mobile-chromium-retry2/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    test-results/demo-Beauty-center-demo-re-1b031-based-on-treatment-duration-mobile-chromium-retry2/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/demo-Beauty-center-demo-re-1b031-based-on-treatment-duration-mobile-chromium-retry2/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/demo-Beauty-center-demo-re-1b031-based-on-treatment-duration-mobile-chromium-retry2/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/demo-Beauty-center-demo-re-1b031-based-on-treatment-duration-mobile-chromium-retry2/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  17 failed
+    [chromium] › tests/e2e/demo.spec.js:23:3 › Spotly Business demo › rejects overlapping appointments for the same collaborator 
+    [chromium] › tests/e2e/demo.spec.js:40:3 › Spotly Business demo › allows adjacent appointments and rejects appointments outside business hours 
+    [chromium] › tests/e2e/demo.spec.js:60:3 › Spotly Business demo › customer validation accepts only synthetic emails and rejects duplicate names 
+    [chromium] › tests/e2e/demo.spec.js:80:3 › Spotly Business demo › loyalty redemption requires sufficient points and explicit confirmation 
+    [chromium] › tests/e2e/demo.spec.js:92:3 › Spotly Business demo › reset restores seeded data and local navigation works on mobile viewport 
+    [chromium] › tests/e2e/demo.spec.js:126:3 › Restaurant demo › loads menu and creates a synthetic reservation 
+    [chromium] › tests/e2e/demo.spec.js:176:3 › Beauty center demo › loads and creates a valid synthetic appointment 
+    [chromium] › tests/e2e/demo.spec.js:191:3 › Beauty center demo › rejects overlapping appointments based on treatment duration 
+    [mobile-chromium] › tests/e2e/demo.spec.js:11:3 › Spotly Business demo › loads all main views and has no runtime page errors 
+    [mobile-chromium] › tests/e2e/demo.spec.js:23:3 › Spotly Business demo › rejects overlapping appointments for the same collaborator 
+    [mobile-chromium] › tests/e2e/demo.spec.js:40:3 › Spotly Business demo › allows adjacent appointments and rejects appointments outside business hours 
+    [mobile-chromium] › tests/e2e/demo.spec.js:60:3 › Spotly Business demo › customer validation accepts only synthetic emails and rejects duplicate names 
+    [mobile-chromium] › tests/e2e/demo.spec.js:80:3 › Spotly Business demo › loyalty redemption requires sufficient points and explicit confirmation 
+    [mobile-chromium] › tests/e2e/demo.spec.js:92:3 › Spotly Business demo › reset restores seeded data and local navigation works on mobile viewport 
+    [mobile-chromium] › tests/e2e/demo.spec.js:126:3 › Restaurant demo › loads menu and creates a synthetic reservation 
+    [mobile-chromium] › tests/e2e/demo.spec.js:176:3 › Beauty center demo › loads and creates a valid synthetic appointment 
+    [mobile-chromium] › tests/e2e/demo.spec.js:191:3 › Beauty center demo › rejects overlapping appointments based on treatment duration 
+  11 passed (14.1m)
+Error: Process completed with exit code 1.
