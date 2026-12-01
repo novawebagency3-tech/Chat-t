@@ -1,75 +1,99 @@
-# SPOTLY 2.0 — Stato dell'applicazione
+# SPOTLY 2.0 — Stato dell'app
 
-**Repository demo:** `novawebagency3-tech/demo-Spotly`  
-**Branch di lavoro:** `feature/unified-spotly-demo`  
-**Ultimo commit verificato nel riepilogo:** `afdf4617b4a3741763e319a2787fd6a22229af57`
+**Repository:** novawebagency3-tech/demo-Spotly  
+**Branch:** feature/unified-spotly-demo  
+**Ultimo commit considerato:** afdf4617b4a3741763e319a2787fd6a22229af57
 
-Legenda: 🟢 presente nella demo; 🔴 da realizzare o completare. La presenza di una schermata dimostrativa non equivale a una funzione pronta per la produzione.
+## Legenda
+- 🟢 Presente nella demo: funzione visibile o simulata con dati fittizi.
+- 🟡 Presente ma da completare/verificare: test non conclusivi o flusso parziale.
+- 🔴 Da realizzare: non implementato come funzione reale.
 
-## 🟢 Già realizzato nella demo
-- Ambienti Business, Customer e Control Center.
-- Navigazione responsive e selezione dei settori.
-- Dati sintetici, modifiche in memoria e avviso di ambiente dimostrativo.
-- Panoramica Business, agenda, clienti, servizi e schede cliente.
-- Controlli locali sulle sovrapposizioni degli appuntamenti.
+## 🟢 Presente nella demo
+- Un unico punto di accesso con ambienti Business, Customer e Control Center.
+- Scelta settore e navigazione responsive.
+- Avviso “AMBIENTE DIMOSTRATIVO – DATI NON REALI”.
+- Dashboard Business, dati sintetici e ripristino della demo.
+- Clienti demo, ricerca/inserimento e scheda cliente.
+- Servizi attivabili/disattivabili in memoria.
+- Agenda demo, creazione appuntamenti e controlli locali su orari/sovrapposizioni.
 - Stati appuntamento, motivazioni, storico locale e no-show manuale.
-- Registrazione demo delle assenze dei collaboratori e blocco delle nuove prenotazioni negli intervalli indicati.
-- Lista d'attesa: visualizzazione, proposta di slot e simulazione di accettazione.
-- Ristorante/pizzeria: prenotazioni tavoli, menu, comande e asporto simulati.
-- Customer: visualizzazione delle prenotazioni e invio di richieste demo.
-- Elementi illustrativi per moduli, punti fedeltà, preventivi, reputazione e Control Center.
-- Documentazione di progetto, requisiti, privacy demo, istruzioni AI e workflow Playwright.
+- Registrazione demo delle assenze e blocco delle nuove prenotazioni negli intervalli indicati.
+- Lista d'attesa demo: proposta slot e simulazione accettazione.
+- Ristorante/pizzeria demo: tavoli, capienza, menu, comande e asporto.
+- Customer: richiesta di prenotazione demo e conteggio richieste.
+- Punti fedeltà e movimenti simulati.
+- Schermate illustrative di moduli, preventivi, reputazione e Control Center.
+- Istruzioni comportamentali di SPOT in src/ai/spotly-ai-instructions.js; sono un contratto documentale, non una AI collegata.
 
-## 🔴 Da realizzare o completare
+## 🟡 Da completare o collaudare nella demo
+- La navigazione e il contenuto della lista d'attesa non superano tutti i controlli Playwright.
+- Il test Customer non trova nel contenuto la dicitura “In attesa di verifica” dopo l'invio; su mobile è presente anche un timeout di interazione nel flusso.
+- La presenza di componenti Customer, Business e Control Center non dimostra che tutte le funzioni previste siano complete.
+- I test della demo sono limitati a Chromium desktop e mobile; servono ulteriori controlli su altri browser, accessibilità, casi limite e regressioni.
+- I controlli locali su appuntamenti, capienza, assenze e lista d'attesa non sostituiscono transazioni e verifiche server-side.
+- Alcuni moduli mostrano soltanto schermate o simulazioni; non sono da considerare operativi.
+
+## Collaudo Playwright verificato
+GitHub Actions **run #70**, ID 46708488244, commit afdf4617b4a3741763e319a2787fd6a22229af57:
+- **36 test superati**
+- **6 test falliti**
+- 42 test complessivi (scenari eseguiti su desktop e mobile).
+
+Errori osservati nei log:
+1. Navigazione Business: il test si aspettava la sezione lista d'attesa con “Anna Demo”, ma il contenuto mostrato restava la panoramica/struttura principale.
+2. Flusso lista d'attesa: stesso mancato riscontro di “Anna Demo” prima di poter proporre lo slot.
+3. Flusso Customer: dopo l'invio la pagina non mostrava “In attesa di verifica”; su mobile il test ha anche registrato un timeout di interazione.
+
+I tre scenari hanno fallito su desktop e mobile. Non sono sei difetti distinti: sono tre scenari ripetuti sui due progetti browser.
+
+[Apri i log della run #70](https://github.com/novawebagency3-tech/demo-Spotly/actions/runs/46708488244)
+
+## 🔴 Non ancora realizzato come prodotto reale
 ### Fondamenta
 - Backend e database persistente.
-- Autenticazione, recupero account, MFA e gestione dispositivi/sessioni.
-- Multi-tenant reale, isolamento dei dati, RLS e autorizzazioni server-side.
-- Ruoli granulari, multi-sede e gestione agenzie/White Label.
+- Autenticazione reale, OTP, recupero PIN/password e MFA.
+- Isolamento multi-tenant e RLS verificata.
+- Ruoli granulari, approvazioni server-side e multi-sede.
+- Sessioni, dispositivi, revoche e audit persistente.
 
 ### Agenda e Customer
-- Disponibilità e prenotazioni atomiche sul server.
-- Protezione da concorrenza e doppie prenotazioni.
-- Durate, pause, assenze, risorse e regole temporali complete.
-- Lista d'attesa con blocco reale degli slot, scadenze e notifiche.
-- Account Customer unico, sincronizzazione e gestione reale dei dati.
+- Prenotazioni atomiche server-side e protezione concorrenza.
+- Risorse, pause, preparazione/riordino e disponibilità completa.
+- Regole reali di modifica, cancellazione, emergenza e conferma cliente.
+- Lista d'attesa con blocchi temporanei reali, scadenze e notifiche.
+- Portale Customer autenticato, account unico e QR sicuri.
 
-### Moduli
-- Pagamenti e Acconto Protetto tramite provider esterno.
-- FairTime operativo.
+### Moduli e servizi
+- Pagamenti, acconti, rimborsi, webhook e Acconto Protetto.
+- FairTime con formula matematica e contestazioni.
 - SPOT AI collegato tramite backend sicuro.
-- Reputation Intelligence e Smart Quote AI operativi.
-- Fidelizzazione completa, Gift Card, referral e campagne.
-- Guardian AI e automazioni controllate.
-- Completamento dei flussi ristorante/pizzeria con backend.
+- Guardian AI e monitoraggio.
+- Reputation Intelligence, Smart Quote AI e analisi operative.
+- Fidelizzazione completa, Gift Card, referral, compleanni, campagne e recupero clienti.
+- Notifiche reali, report e statistiche persistenti.
+- Gestione completa ristorante/pizzeria e ordini.
 
 ### Privacy e operatività
-- Privacy Center e registrazione effettiva dei consensi.
-- Retention, esportazione e cancellazione dei dati.
-- Audit persistente, backup cifrati e prove di ripristino.
-- Monitoraggio, incident response e verifiche di sicurezza.
+- Privacy Center e gestione consensi reale.
+- Retention, esportazione e cancellazione.
+- Backup cifrati, restore, monitoraggio e incident response.
+- Revisione legale, DPIA ove necessaria, contratti provider e audit indipendente.
 
-## Collaudo
-L'ultima esecuzione citata nel riepilogo è GitHub Actions **#70** (run ID `46708488244`), sul commit `afdf4617b4a3741763e319a2787fd6a22229af57`. Il riepilogo disponibile riportava 36 test superati e 6 falliti su 42. I problemi riguardavano scenari della lista d'attesa/navigazione e Customer, inclusa un'interazione mobile.
-
-[Apri l'esecuzione #70](https://github.com/novawebagency3-tech/demo-Spotly/actions/runs/46708488244)
-
-**Nota:** prima di riprendere lo sviluppo bisogna verificare nuovamente lo stato attuale del branch e dell'ultima esecuzione. Non considerare questo conteggio come risultato aggiornato se sono stati eseguiti altri test.
-
-## Ordine di lavoro
-1. Verificare e correggere i test falliti.
-2. Aggiornare la tracciabilità dei requisiti rispetto ai flussi effettivi.
-3. Completare e collaudare la demo.
-4. Definire architettura e database.
-5. Implementare identità, autorizzazioni e isolamento tenant.
+## Prossimo ordine di lavoro
+1. Correggere i tre scenari Playwright falliti e rieseguire la suite.
+2. Aggiornare la mappa di tracciabilità e la checklist QA con i requisiti dei due documenti storici.
+3. Completare e collaudare i flussi demo, senza dichiararli funzioni di produzione.
+4. Definire architettura e database definitivi.
+5. Implementare autenticazione, ruoli e isolamento tenant.
 6. Implementare backend Agenda e Customer.
 7. Implementare privacy, audit, backup e ripristino.
-8. Integrare pagamenti e FairTime.
+8. Integrare pagamenti e FairTime dopo approvazioni tecniche/legali.
 9. Integrare SPOT AI e Guardian AI.
 10. Completare gli altri moduli e svolgere verifiche indipendenti.
 
-## Vincoli
-- Nessun dato reale nella demo.
-- Nessun pagamento o messaggio reale.
-- Nessuna modifica a produzione, Supabase LIVE o Vercel LIVE senza autorizzazione esplicita.
+## Vincoli permanenti
+- Solo dati sintetici nella demo.
+- Nessun pagamento, messaggio o API reale.
+- Nessuna modifica ad app originale, Supabase LIVE, Vercel LIVE o produzione senza autorizzazione esplicita.
 - Nessuna funzione è completata solo perché appare nell'interfaccia.
